@@ -1,13 +1,13 @@
 Add customization files to _config/roguelike_dungeons/settings/_
 
-See examples [here](https://github.com/Greymerk/rd-settings). Settings files can be named whatever you like. I tend to either use .txt or .json as the file extension.
+See examples [here](https://github.com/Greymerk/rd-settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
 
 ## Structure
 * "name" : String - required - "[domain:]path" if no domain is specified it is set to "default"
 * "inherit" : Array - a list of other settings by name.
 * "criteria" : Object - see [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
 * "exclusive" : Boolean - (default: false) - If selected, the dungeon will only use these settings
-* "overrides" : Array see [Overrides](https://github.com/Greymerk/minecraft-roguelike/wiki/Overrides)
+* "overrides" : Array - Overrides the specified settings instead of merging. see [Overrides](https://github.com/Greymerk/minecraft-roguelike/wiki/Overrides)
 * "tower" : Object - see [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings)
 * "loot_rules" : Array - see [Loot](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Rules)
 * "loot_tables" : Array - see [Loot#tables](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Rules#loot-table)
