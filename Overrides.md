@@ -1,4 +1,7 @@
-Overrides the specified settings instead of merging.
+**Type**: array of string
+**Example**: ["TOWER", "ROOMS"]
+
+Overrides the specified settings instead of merging from inherited [dungeon settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings).
 
 Possible values come from the [SettingsType](https://github.com/Greymerk/minecraft-roguelike/blob/master/src/main/java/greymerk/roguelike/dungeon/settings/SettingsType.java) enum and include the following values as text strings.
 * `TOWER`
