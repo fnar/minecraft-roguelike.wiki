@@ -1,4 +1,4 @@
-**Type**: array of string
+**Type**: array of string  
 **Example**: ["TOWER", "ROOMS"]
 
 Overrides the specified settings instead of merging from inherited [dungeon settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings).
