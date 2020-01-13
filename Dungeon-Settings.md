@@ -15,7 +15,6 @@ See examples [here](https://github.com/Greymerk/rd-settings). Settings files can
 * "num_rooms" : Array - see [layout#num_rooms](https://github.com/Greymerk/minecraft-roguelike/wiki/Layout#num-rooms)
 * "scatter" : Array - see [layout#scatter](https://github.com/Greymerk/minecraft-roguelike/wiki/Layout#scatter)
 * "rooms" : Array - see [rooms](https://github.com/Greymerk/minecraft-roguelike/wiki/Rooms)
-* "secrets" : Array - see secrets
 * "themes" : Array - see [themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
 * "segments" : Array - see [segments](https://github.com/Greymerk/minecraft-roguelike/wiki/Segments)
 * "spawners" : Array - see [spawners](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
