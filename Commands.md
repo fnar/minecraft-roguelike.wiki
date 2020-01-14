@@ -11,6 +11,10 @@ The in-game commands are mainly intended for debugging and testing.
 * `roguelike dungeon [here | nearby | X Z] setting`
   * where setting is a name defined in a [Dungeon Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)
   * may be listed with the `roguelike settings list` command
+* `roguelike tower`
+  * lists all available tower types
+* `roguelike tower type`
+  * spawn a tower of the specified type at the location of the caller
 * `roguelike config reload`
   * reload the [Config File](https://github.com/Greymerk/minecraft-roguelike/wiki/Config-File) at runtime
 * `roguelike settings reload`
