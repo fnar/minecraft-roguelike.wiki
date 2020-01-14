@@ -9,6 +9,6 @@ All fields are optional
   * "pillar" : BlockFactory
   * "stair" : MetaBlock (Stair block that supports standard minecraft stair BlockStates)
   * "floor" : BlockFactory
-  * "door" : MetaBlock (Door block that supports standard minecraft door BlockStates)
+  * "door" : MetaBlock Shorthand (Door block that supports standard minecraft door BlockStates)
   * "lightblock" : BlockFactory
   * "liquid" : BlockFactory
