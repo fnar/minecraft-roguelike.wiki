@@ -47,7 +47,7 @@ Specialty items are the named variants of equipment, such as Surplus Pantaloons
 
 * Object
   * type: String - "specialty"
-  * equipment: String - "sword", "bow", "helm", "chest", "legs", "feet", "pick", "axe", "shovel" 
+  * equipment: String - "sword", "bow", "helmet", "chest", "legs", "feet", "pick", "axe", "shovel" 
   * quality: String - "wood", "stone", "iron", "gold", "diamond"
   * level: Integer - 0-4
 
