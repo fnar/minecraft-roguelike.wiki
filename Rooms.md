@@ -56,7 +56,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * spawner: [SKELETON, SPIDER, ZOMBIE]
   * chest: [ARMOUR, TOOLS, WEAPONS]
 * **NETHERFORT**: Large room with obsidian pillars and spawners
-  * spawner: ZOMBIE
+  * spawner: [SKELETON, SPIDER, ZOMBIE]
 * **OBSIDIAN**: large room with several chests and many spawners
   * spawner: [SKELETON, SPIDER, ZOMBIE]
   * chest: [ARMOUR, ORE, WEAPONS]
