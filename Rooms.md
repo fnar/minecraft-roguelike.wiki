@@ -24,7 +24,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * chest: STARTER
 * **BLAZE**
   * room with obsidian encased blaze spawner over lava pit
-  * spawner: BLAZE
+  * spawner: [BLAZE, LAVASLIME, PIGZOMBIE, WITHERSKELETON]
 * **BTEAM**
   * [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ) by [generikb](https://twitter.com/generikb)
 * **BRICK**
@@ -77,12 +77,13 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * spawner: [SKELETON, SPIDER, ZOMBIE]
   * chest: [ARMOUR, TOOLS, WEAPONS]
 * **NETHERFORT**
-  * Large room with obsidian pillars and spawners
+  * Large room with obsidian pillars and a central carpet of Netherwart. Has spawners and 1-4 chest.
   * spawner: [SKELETON, SPIDER, ZOMBIE]
+  * chest: [ARMOUR, ENCHANTING, POTIONS, ORE, TOOLS, WEAPONS]
 * **OBSIDIAN**
   * large room with several chests and many spawners
   * spawner: [SKELETON, SPIDER, ZOMBIE]
-  * chest: [ARMOUR, ORE, WEAPONS]
+  * chest: [ARMOUR, ENCHANTING, POTIONS, ORE, TOOLS, WEAPONS]
 * **OSSUARY**
   * large room with skulls
 * **PIT**
