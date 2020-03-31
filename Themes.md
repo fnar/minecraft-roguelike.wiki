@@ -15,40 +15,40 @@ If a base is not selected then your primary and secondary blocksets will be laye
 
 All themes seen in the mod normally are available as base themes which may be invoked by assigning them to the base. There are also extra themes which are normally unused, but available.
 
-The available base themes are:
+The available base themes are
 
-* OAK: Stone brick with oak highlights
-* SPRUCE: Stone brick with spruce highlights
+* BLING: Random diamond, gold, emerald, lapis blocks.
+* BRICK: Solid brick walls
+* CAVE: Smooth stone and ores with gravel mixed floor
+* CHECKER: Obsidian and Quartz checker pattern, with quartz features
 * CRYPT: Stonebrick
+* DARKHALL: Stone bricks and dark oak highlights
+* DARKOAK: Solid dark oak walls
+* ENDER: Checkered endstone and obsidian
+* ENIICE: Experimental
+* ENIKO2: Broken Stonebrick walls with dark stained clay checkered floors
+* ENIKO: Stonebrick walls with light stained clay checkered floors
+* ENIQUARTZ: Experimental
+* ETHO: Wood walls with grass floors
+* ETHOTOWER: Stained clay and sandstone
+* HOUSE: Stone walls and wooden highlights
+* ICE: Packed ice walls with quartz stairs
+* JUNGLE: Mixed stonebrick with chiselled. Jungle log secondary pillars
+* MINESHAFT: Smooth stone and ores
 * MOSSY: Cobble/mossy walls with silverfish.
 * MUDDY: Broken stonebrick with dirt/soulsand floor
 * NETHER: Netherbrick with netherrack, quartz ore etc.
-* SANDSTONE: Solid sandstone 
-* QUARTZ: Solid quartz
-* BLING: Random diamond, gold, emerald, lapis blocks.
-* CHECKER: Obsidian and Quartz checker pattern, with quartz features
-* RAINBOW: Repeating checkered patterns of colored stained clay, with acacia highlights
-* SNOW: Stonebrick, spruce log and cobble stairs
-* JUNGLE: Mixed stonebrick with chiselled. Jungle log secondary pillars
-* BRICK: Solid brick walls
-* DARKOAK: Solid dark oak walls
-* ICE: Packed ice walls with quartz stairs
-* ENIKO: Stonebrick walls with light stained clay checkered floors
-* ENIKO2: Broken Stonebrick walls with dark stained clay checkered floors
-* ENIQUARTZ: Experimental
-* ENIICE: Experimental
-* TOWER: Broken cobble/brick walls - used in default rogue tower
-* ETHO: Wood walls with grass floors
-* CAVE: Smooth stone and ores with gravel mixed floor
-* SEWER: Stone brick with a lot of mossy brick
-* ENDER: Checkered endstone and obsidian
-* MINESHAFT: Smooth stone and ores
-* ETHOTOWER: Stained clay and sandstone
+* OAK: Stone brick with oak highlights
 * PYRAMID: Sandstone blocks
-* DARKHALL: Stone bricks and dark oak highlights
-* TEMPLE: Prismarine and sea lanterns
+* QUARTZ: Solid quartz
+* RAINBOW: Repeating checkered patterns of colored stained clay, with acacia highlights
+* SANDSTONE: Solid sandstone
 * SANDSTONERED: Red sandstone with red sand mixed in
-* HOUSE: Stone walls and wooden highlights
+* SEWER: Stone brick with a lot of mossy brick
+* SNOW: Stonebrick, spruce log and cobble stairs
+* SPRUCE: Stone brick with spruce highlights
+* TEMPLE: Prismarine and sea lanterns
+* TOWER: Broken cobble/brick walls - used in default rogue tower
 
 
 
