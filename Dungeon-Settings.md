@@ -1,4 +1,4 @@
-Add customization files to _config/roguelike_dungeons/settings/_
+Add customization files to `_config/roguelike_dungeons/settings/*`. Roguelike Dungeons will load files inside of subdirectories recursively. This enables settings files to be be organized by concern, e.g. `loot/`, or `undead/`.
 
 See examples [here](https://github.com/Greymerk/rd-settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
 
