@@ -13,7 +13,7 @@ A spawner setting maps spawn potentials to a spawner type. Spawn potentials are 
 
 SpawnerType refers to a set of enum constants defined in Roguelike Dungeons:
 
-CREEPER, CAVESPIDER, SPIDER, SKELETON, ZOMBIE, SILVERFISH, ENDERMAN, WITCH, LAVASLIME, BLAZE, SLIME, PIGZOMBIE
+CREEPER, CAVESPIDER, SPIDER, SKELETON, ZOMBIE, SILVERFISH, ENDERMAN, WITCH, LAVASLIME, BLAZE, SLIME, PIGZOMBIE, GHAST
 
 ## SpawnPotential (Object)
 
