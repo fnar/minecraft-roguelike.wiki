@@ -13,6 +13,9 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
     * Array - of levels 0-4
   * count : Integer - for "single" or "secret" (default 1)
   * weight : Integer - for "random" (default 1)
+  * spawners: String or Array of Strings representing SpawnerTypes
+    * See [SpawnerType](https://github.com/srwaggon/minecraft-roguelike/wiki/Spawner-Settings) for options
+    * Defaults are set by [room type](https://github.com/srwaggon/minecraft-roguelike/wiki/Spawner-Settings)
 
 ## Room List
 * **ASHLEA**
