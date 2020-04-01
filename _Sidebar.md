@@ -2,7 +2,8 @@
 
 **[Dungeon Settings](https://github.com/srwaggon/minecraft-roguelike/wiki/Dungeon-Settings)**
 * [Criteria](https://github.com/srwaggon/minecraft-roguelike/wiki/Criteria)
-* [Tower](https://github.com/srwaggon/minecraft-roguelike/wiki/Tower-Settings) 
+* [Tower](https://github.com/srwaggon/minecraft-roguelike/wiki/Tower-Settings)
+* [Overrides](https://github.com/srwaggon/minecraft-roguelike/wiki/Overrides)
 * [Layout](https://github.com/srwaggon/minecraft-roguelike/wiki/Layout)
 * [Themes](https://github.com/srwaggon/minecraft-roguelike/wiki/Themes)
     * [BlockSets](https://github.com/srwaggon/minecraft-roguelike/wiki/BlockSets)
