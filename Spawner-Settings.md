@@ -56,8 +56,9 @@ A list of vanilla MobIDStrings can be found [here](https://minecraft.gamepedia.c
   "spawners" : [
     {
       "type" : "ZOMBIE",
+      "weight" : 1,
       "potentials" : [
-        {"name" : "minecraft:vindication_illager"},
+        {"name" : "minecraft:vindication_illager", "weight": 10},
         {"name" : "minecraft:witch"}
       ],
       "level" : [0, 1]
