@@ -4,7 +4,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 
 * Object
   * name : String - Room name
-  * type : String - "single", "random", or "secret"
+  * frequency : String - "single", "random", or "secret"
     * single : will spawn once
     * random : will be selected using weighted randomness
     * secret : will be added if space is found behind a corridor segment that supports secret rooms
@@ -25,40 +25,40 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   "name": "rooms:generic",
   "overrides": ["ROOMS"],
   "rooms": [
-    {"level": [2], "type": "single", "name": "PRISON", "count": 3},
-    {"level": [4], "type": "single", "name": "NETHERFORT", "count": 3},
-    {"level": [4], "type": "single", "name": "OBSIDIAN", "count": 1},
-    {"level": [4], "type": "single", "name": "DARKHALL", "count": 1},
+    {"level": [2], "frequency ": "single", "name": "PRISON", "count": 3},
+    {"level": [4], "frequency ": "single", "name": "NETHERFORT", "count": 3},
+    {"level": [4], "frequency ": "single", "name": "OBSIDIAN", "count": 1},
+    {"level": [4], "frequency ": "single", "name": "DARKHALL", "count": 1},
 
-    {"level": [0, 1, 2, 3, 4], "type": "single", "name": "REWARD", "count": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "single", "name": "REWARD", "count": 1},
 
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "CORNER", "weight": 10},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "DARKHALL", "weight": 10},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "FIRE", "weight": 5},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "MESS", "weight": 5},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "LAB", "weight": 5},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "LIBRARY", "weight": 5},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "STORAGE", "weight": 5},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "CORNER", "weight": 10},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "DARKHALL", "weight": 10},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "FIRE", "weight": 5},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "MESS", "weight": 5},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "LAB", "weight": 5},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "LIBRARY", "weight": 5},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "STORAGE", "weight": 5},
 
-    {"level": [1, 2, 3], "type": "random", "name": "PRISON", "weight": 10},
-    {"level": [2, 3, 4], "type": "random", "name": "OBSIDIAN", "weight": 10},
-    {"level": [0, 1, 2, 3, 4], "type": "single", "name": "BRICK", "spawners": "SLIME", "count": 1},
-    {"level": [0, 1, 2, 3, 4], "type": "single", "name": "BRICK", "spawners": "BLAZE", "count": 1},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "BRICK", "spawners": "ENDERMAN", "weight": 1},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "NETHER", "weight": 15},
-    {"level": [0, 1, 2, 3, 4], "type": "random", "name": "NETHERFORT", "weight": 5},
+    {"level": [1, 2, 3], "frequency ": "random", "name": "PRISON", "weight": 10},
+    {"level": [2, 3, 4], "frequency ": "random", "name": "OBSIDIAN", "weight": 10},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "single", "name": "BRICK", "spawners": "SLIME", "count": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "single", "name": "BRICK", "spawners": "BLAZE", "count": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "BRICK", "spawners": "ENDERMAN", "weight": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "NETHER", "weight": 15},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "name": "NETHERFORT", "weight": 5},
 
-    {"level": [0, 1, 2, 3, 4], "type": "secret", "name": "REWARD", "count": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "secret", "name": "REWARD", "count": 1},
 
-    {"level": [0, 1], "type": "secret", "name": "MUSIC", "count": 1},
-    {"level": [1, 2, 3], "type": "secret", "name": "SMITH", "count": 1},
-    {"level": [1, 3], "type": "secret", "name": "BTEAM", "count": 1},
-    {"level": [0, 2, 4], "type": "secret", "name": "BEDROOM", "count": 3},
-    {"level": [0, 1], "type": "secret", "name": "CAKE", "count": 1},
-    {"level": [1, 3], "type": "secret", "name": "ENCHANT", "count": 1},
-    {"level": [0, 1, 2, 3, 4], "type": "secret", "name": "FIREWORK", "count": 1},
-    {"level": [2, 3, 4], "type": "secret", "name": "LIBRARY", "count": 1},
-    {"level": [1, 3], "type": "secret", "name": "STORAGE", "count": 1}
+    {"level": [0, 1], "frequency ": "secret", "name": "MUSIC", "count": 1},
+    {"level": [1, 2, 3], "frequency ": "secret", "name": "SMITH", "count": 1},
+    {"level": [1, 3], "frequency ": "secret", "name": "BTEAM", "count": 1},
+    {"level": [0, 2, 4], "frequency ": "secret", "name": "BEDROOM", "count": 3},
+    {"level": [0, 1], "frequency ": "secret", "name": "CAKE", "count": 1},
+    {"level": [1, 3], "frequency ": "secret", "name": "ENCHANT", "count": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "secret", "name": "FIREWORK", "count": 1},
+    {"level": [2, 3, 4], "frequency ": "secret", "name": "LIBRARY", "count": 1},
+    {"level": [1, 3], "frequency ": "secret", "name": "STORAGE", "count": 1}
   ]
 }
 ```
