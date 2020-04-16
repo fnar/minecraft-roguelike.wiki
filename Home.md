@@ -7,11 +7,7 @@ As of 1.8.0 the json settings have been overhauled. This was done to simplify th
 
 # Settings Demo
 
-I've created a repository of demo settings to use as a reference:
-
-https://github.com/Greymerk/rd-settings
-
-This collection of settings will replicate the default dungeon.
+Examples of dungeon settings can be found within the repository: https://github.com/srwaggon/minecraft-roguelike/tree/master/run/config/roguelike_dungeons/settings.
  
 # External resources
 * http://json.org/ Json Reference
