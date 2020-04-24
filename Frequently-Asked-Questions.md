@@ -1,5 +1,5 @@
 ## How do I add modded loot?
-This fork of Roguelike Dungeons prefers the loot table `` over Greymerk's original loot.
+This fork of Roguelike Dungeons should automatically pull from modded loot injections, assuming they inject into default [minecraft loot tables](https://minecraft.gamepedia.com/Loot_table#List_of_loot_tables). This mod prefers the loot table `minecraft:chests/simple_dungeon` over Greymerk's original loot. However, this is entirely configurable, by changing the [loot settings](https://github.com/srwaggon/minecraft-roguelike/wiki/Loot-Rules).
 
 ## How do I get better loot?
 The **quickest** way is to use Greymerk's original loot. This option is great for a vanilla experience.
