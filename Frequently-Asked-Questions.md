@@ -1,3 +1,6 @@
+## Coming to 1.14 / 1.15?
+I'd love to. It's a lot of work. I'll see what I can do. 😀
+
 ## How do I add modded loot?
 This fork of Roguelike Dungeons should automatically pull from modded loot injections, assuming they inject into default [minecraft loot tables](https://minecraft.gamepedia.com/Loot_table#List_of_loot_tables). This mod prefers the loot table `minecraft:chests/simple_dungeon` over Greymerk's original loot. However, this is entirely configurable, by changing the [loot settings](https://github.com/srwaggon/minecraft-roguelike/wiki/Loot-Rules).
 
