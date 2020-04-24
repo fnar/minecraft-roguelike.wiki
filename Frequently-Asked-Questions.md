@@ -13,3 +13,13 @@ Create a configuration that overrides the `builtin:loot` setting and inherit fro
 This works because most dungeons pull from `builtin:loot` by default. By overriding it, they receive Greymerk's loot instead.
 
 ## Why are my dungeons empty?
+The original mod has some quirky bugs that I'm still discovering.
+
+One reason dungeons generate empty is because there could be an issue in your configurations.
+
+Another reason which causes empty dungeons is due to "partial" dungeons being asked to generate. You can see a list of your dungeon settings via the command `/roguelike settings list`. Only settings which are listed as "[exclusive](https://github.com/srwaggon/minecraft-roguelike/wiki/Dungeon-Settings)" __should__ generate, but I continue to find surprises in the original piece of art.
+
+Another issue which causes empty dungeons is if they are generated in an inappropriate biome, e.g. a dungeon generated in an ocean or a river biome but no ocean- or river-biome dungeons are defined. In this case, I believe that the "base" dungeon is used, and it is empty. Sad times. I'll work on that when I can. An easy work around is to configure your own dungeons and make sure that there is at least one configuration that will generate in any biome.
+
+## Are there examples of configured dungeons?
+Examples for how to customise dungeon configurations are here: https://github.com/srwaggon/minecraft-roguelike/tree/master/run/config/roguelike_dungeons/settings
