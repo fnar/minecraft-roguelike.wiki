@@ -1,5 +1,7 @@
 [Home](https://github.com/srwaggon/minecraft-roguelike/wiki)
 
+[Frequently Asked Questions](https://github.com/srwaggon/minecraft-roguelike/wiki/Frequently-Asked-Questions)
+
 [Dev Notes](https://github.com/srwaggon/minecraft-roguelike/wiki/Dev-Notes)
 
 **[Dungeon Settings](https://github.com/srwaggon/minecraft-roguelike/wiki/Dungeon-Settings)**
