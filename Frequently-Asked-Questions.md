@@ -1,6 +1,9 @@
 ## Is this an addon or a replacement for [Roguelike Dungeons](https://github.com/Greymerk/minecraft-roguelike)?
 This is a fork, meaning that it is a replacement. It is intended to be an upgrade with additional features and bug fixes since the original version has stopped being maintained by the original author.
 
+## How can I migrate from Greymerk's Roguelike Dungeons?
+I'm writing a [migration guide](https://github.com/srwaggon/minecraft-roguelike/wiki/Migration-Guide)!
+
 ## Coming to 1.14 / 1.15?
 I'd love to. It's a lot of work. I'll see what I can do. 😀
 
