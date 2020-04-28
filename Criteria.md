@@ -5,13 +5,11 @@ All fields are optional. Adding no fields will permit the dungeon to spawn anywh
 ## Structure
 
 * Object
-  * "dimensionBL": Array of int
-    * Dimension blacklist by ID number
-  * "dimensionWL": Array of int
-    * Dimension whitelist by ID number
   * "biomes": Array of String
-    * Biome Name
+    * List of Biome Names where this dungeon can spawn. Blank means this dungeon can spawn in any biome.
   * "biomeTypes": Array of String 
-    * Forge Biome Dictionary Name
+    * List of Forge Biome Dictionary Names where this dungeon can spawn. Blanks means this dungeon can spawn in any biome type.
+  * "dimensions": Array of Integers
+    * Integers (numbers) representing dimension ids where this dungeon can spawn. Blank means this dungeon can spawn in any dimension.
   * "weight": int
     * If multiple criteria are met, weight will determine the odds of each settings file being picked for generation at the time that a dungeon is spawned.
