@@ -5,7 +5,7 @@ This is a fork, meaning that it is a replacement. It is intended to be an upgrad
 I'd love to. It's a lot of work. I'll see what I can do. 😀
 
 ## How do I add modded loot?
-This fork of Roguelike Dungeons should automatically pull from modded loot injections, assuming they inject into default [minecraft loot tables](https://minecraft.gamepedia.com/Loot_table#List_of_loot_tables). This mod prefers the loot table `minecraft:chests/simple_dungeon` over Greymerk's original loot. However, this is entirely configurable, by changing the [loot settings](https://github.com/srwaggon/minecraft-roguelike/wiki/Loot-Rules).
+This fork of Roguelike Dungeons should automatically pull from modded loot injections, assuming they inject into default [minecraft loot tables](https://minecraft.gamepedia.com/Loot_table#List_of_loot_tables). This mod prefers the loot table `minecraft:chests/simple_dungeon` over Greymerk's [original loot](https://github.com/Greymerk/minecraft-roguelike/blob/master/src/main/java/greymerk/roguelike/dungeon/settings/base/SettingsLootRules.java). However, this is entirely configurable, by changing the [loot settings](https://github.com/srwaggon/minecraft-roguelike/wiki/Loot-Rules).
 
 ## How do I get better loot?
 The **quickest** way is to use Greymerk's original loot. This option is great for a vanilla experience.
