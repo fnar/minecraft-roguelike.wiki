@@ -30,8 +30,10 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
   * make dungeon generation absurdly random.
 * rogueSpawners=true
   * enable modded control over spawners. Otherwise vanilla spawners (with vanilla custom metadata) are used.
+* spawnChance=1.0
+ * This is a percentage between 0.0 - 1.0 (effectively 0-100%) of whether a dungeon will or will not generate once a chunk has been elected as a "dungeon chunk."
 * spawnFrequency=10
-  * A roughly inverse logarithmic scale value. see table below
+  * This value effectively determines how spread apart the dungeons are. A lower value here produces a higher occurrence of dungeons, whereas a higher value produces dungeons less frequently. A roughly inverse logarithmic scale value. see table below
 * upperLimit=100
   * Adjust the upper limit on dungeon surface spawning (the tower)
 
