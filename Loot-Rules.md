@@ -44,5 +44,5 @@ The following explains what's included in these chest types by default
 
 ## Treasure Sets
 These unfortunately cannot yet be specified in settings, but are referenced from rooms.
-* `COMMON` chests can manifest as one of any of [ARMOUR, BLOCKS, EMPTY, FOOD, REWARD, SUPPLIES, TOOLS, WEAPONS]
-* `RARE` chests can manifest as one of any of [ARMOUR, ENCHANTING, POTIONS, ORE, REWARD, TOOLS, WEAPONS]
+* `COMMON` chests can manifest as one of any of [`ARMOUR`, `BLOCKS`, `EMPTY`, `FOOD`, `REWARD`, `SUPPLIES`, `TOOLS`, `WEAPONS`]
+* `RARE` chests can manifest as one of any of [`ARMOUR`, `ENCHANTING`, `POTIONS`, `ORE`, `REWARD`, `TOOLS`, `WEAPONS`]
