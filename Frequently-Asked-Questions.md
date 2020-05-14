@@ -2,6 +2,9 @@
 This is a fork, meaning that it is a replacement. It is intended to be an upgrade with additional features and bug fixes since the original version has stopped being maintained by the original author.
 
 ## How can I migrate from Greymerk's Roguelike Dungeons?
+If you have no custom dungeons or configurations, you're already set! There should be no work other than adding this fork and removing the original Roguelike Dungeons.
+
+If you have custom configurations, then you will need to migrate some settings.
 I'm writing a [migration guide](https://github.com/srwaggon/minecraft-roguelike/wiki/Migration-Guide)!
 
 ## Coming to 1.14 / 1.15?
