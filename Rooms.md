@@ -70,15 +70,15 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * treasure: `RARE`
 * **LAB**
   * medium size room with brewing stand
-  * treasure: BREWING
+  * treasure: `BREWING`
 * **LIBRARY**
   * room with book shelves, desks, and light
 * **MESS**
   * medium size room with food chests and "tables"
-  * treasure: FOOD
+  * treasure: `FOOD`
 * **MUSIC**
   * Medium size room with juke box and music chest
-  * treasure: MUSIC
+  * treasure: `MUSIC`
 * **NETHER**
   * small room with spawners in corners and a chest
   * spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
