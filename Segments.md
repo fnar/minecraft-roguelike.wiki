@@ -23,7 +23,7 @@ A segment is a piece of world generation that occurs on corridor walls. Some seg
   * SPAWNER
   * WHEAT
   * TOMB
-  * CHEST
+  * CHEST (contains `COMMON` treasure)
   * SILVERFISH
   * SKULL
   * FLOWERS
