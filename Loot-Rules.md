@@ -38,7 +38,7 @@ The following explains what's included in these chest types by default
 * `SUPPLIES` : Various bits and bobs, often includes seeds and saplings
 * `SMITH` : A Tempered blade and some ore
 * `MUSIC` : A record
-* `REWARD` : Nothing by default. This is included in special reward rooms.
+* `REWARD` : Vanilla Minecraft loot by default. This is included in special reward rooms. If mods automatically inject their loot into Vanilla Minecraft loot tables, that loot should appear in these chests.
 * `EMPTY` : Nothing. This chest is excluded from rules that target all chests.
 * `BREWING` : Brewing supplies
 
