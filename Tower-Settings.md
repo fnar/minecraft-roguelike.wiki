@@ -18,6 +18,8 @@ Tower refers to the above-ground area of the dungeon, including the stairway (or
 * BUNKER - A modern looking military bunker (unused)
 * RUIN - A crumbled rogue tower (unused)
 * HOLE - A totally missing tower with a hole rather than stairs (unused)
+* TREE
+* BUMBO
 
 ## Example
 A quartz pyramid
