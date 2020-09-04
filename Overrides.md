@@ -3,7 +3,7 @@
 
 Overrides the specified settings instead of merging from inherited [dungeon settings](https://github.com/srwaggon/minecraft-roguelike/wiki/Dungeon-Settings).
 
-Possible values come from the [SettingsType](https://github.com/srwaggon/minecraft-roguelike/blob/master/src/main/java/srwaggon/roguelike/dungeon/settings/SettingsType.java) enum and include the following values as text strings.
+Possible values come from the [SettingsType](https://github.com/srwaggon/minecraft-roguelike/blob/master/src/main/java/greymerk/roguelike/dungeon/settings/SettingsType.java) enum and include the following values as text strings.
 * `TOWER`
 * `LOOTRULES`
 * `SECRETS`
@@ -50,4 +50,4 @@ The loot will appear in every chest because the it is defined for every floor (`
 
 The loot will only contain wheat seeds because the top-level `loot_rules` definition _overrides_ the inherited loot rules from `demo:loot`. Any loot tables loaded from `demo:loot` are discarded, whereas the additional `loot_rules` are preserved and their items will appear in chests throughout the dungeon.
 
-For further reading, refer to the [tests](https://github.com/srwaggon/minecraft-roguelike/blob/master/src/test/java/srwaggon/roguelike/dungeon/settings/DungeonSettingsTest.java) as documentation.
+For further reading, refer to the [tests](https://github.com/srwaggon/minecraft-roguelike/blob/master/src/test/java/greymerk/roguelike/dungeon/settings/DungeonSettingsTest.java) as documentation.
