@@ -148,7 +148,6 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 
     {"level": [1, 2, 3], "frequency ": "random", "type": "PRISON", "weight": 10},
     {"level": [2, 3, 4], "frequency ": "random", "type": "OBSIDIAN", "weight": 10},
-    {"level": [0, 1, 2, 3, 4], "frequency ": "single", "type": "BRICK", "spawners": "SLIME", "count": 1},
     {"level": [0, 1, 2, 3, 4], "frequency ": "single", "type": "BRICK", "spawners": "BLAZE", "count": 1},
     {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "BRICK", "spawners": "ENDERMAN", "weight": 1},
     {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "NETHER", "weight": 15},
