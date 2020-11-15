@@ -9,10 +9,10 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
     * **random**: will be selected using weighted randomness
     * **secret**: will be added if space is found behind a corridor segment that supports secret rooms
   * **level**: `Integer` or `Array` of `Integers`
-    * `Integer` - 0-4
-    * `Array` - of levels 0-4
-  * **count**: `Integer` - for "single" or "secret" (default 1)
-  * **weight**: `Integer` - for "random" (default 1)
+    * `Integer` - `0`-`4`
+    * `Array` - of levels `0`-`4`
+  * **count**: `Integer` - for `single` or `secret` (default `1`)
+  * **weight**: `Integer` - for `random` (default `1`)
   * **spawnerId** (optional): `String` - Name of a matching SpawnerSetting
     * See [Spawners](Spawner-Settings)
     * Defaults mobs are set by [room type](Room-Types) if no spawnerId is provided
