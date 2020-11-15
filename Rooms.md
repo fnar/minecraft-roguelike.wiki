@@ -14,8 +14,8 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * count : Integer - for "single" or "secret" (default 1)
   * weight : Integer - for "random" (default 1)
   * spawnerId: String - Name of a matching SpawnerSetting
-    * See [Spawners](https://github.com/srwaggon/minecraft-roguelike/wiki/Spawner-Settings)
-    * Defaults mobs are set by [room type](https://github.com/srwaggon/minecraft-roguelike/wiki/Rooms#room-list) if no spawnerId is provided
+    * See [Spawners](../Spawner-Settings)
+    * Defaults mobs are set by [room type](../Room-Types) if no spawnerId is provided
   * **treasureType** (optional) : `String` - Name for the types of treasure that should be used when generating chests in this room
 
 ### Example RoomSetting
