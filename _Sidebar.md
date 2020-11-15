@@ -1,7 +1,7 @@
-[Home](/)
-[Frequently Asked Questions](Frequently-Asked-Questions)
-[Migration Guide](Migration-Guide)
-[Dev Notes](Dev-Notes)
+[Home](/)  
+[Frequently Asked Questions](Frequently-Asked-Questions)  
+[Migration Guide](Migration-Guide)  
+[Dev Notes](Dev-Notes)  
 **[Dungeon Settings](Dungeon-Settings)**
 * [Criteria](Criteria)
 * [Tower](Tower-Settings)
@@ -17,5 +17,6 @@
 * [Segments](Segments)
 * [Spawners](Spawner-Settings)
 * [Filters](Filters)
-**[Config](Config-File)**
-**[Commands](Commands)**
+
+**[Config](Config-File)**  
+**[Commands](Commands)**  
