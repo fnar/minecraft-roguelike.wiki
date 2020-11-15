@@ -16,6 +16,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * spawnerId: String - Name of a matching SpawnerSetting
     * See [Spawners](https://github.com/srwaggon/minecraft-roguelike/wiki/Spawner-Settings)
     * Defaults mobs are set by [room type](https://github.com/srwaggon/minecraft-roguelike/wiki/Rooms#room-list) if no spawnerId is provided
+  * treasureType : `String` - Name for the types of treasure that should be used when generating chests in this room
 
 ## Room Types
 * **ASHLEA**
