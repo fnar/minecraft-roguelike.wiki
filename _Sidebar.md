@@ -17,6 +17,7 @@
 * [Loot](https://github.com/srwaggon/minecraft-roguelike/wiki/Loot-Rules)
     * [Items](https://github.com/srwaggon/minecraft-roguelike/wiki/Loot-Items)
 * [Rooms](https://github.com/srwaggon/minecraft-roguelike/wiki/Rooms)
+  * [Room Types](https://github.com/srwaggon/minecraft-roguelike/wiki/Room-Types)
 * [Segments](https://github.com/srwaggon/minecraft-roguelike/wiki/Segments)
 * [Spawners](https://github.com/srwaggon/minecraft-roguelike/wiki/Spawner-Settings)
 * [Filters](https://github.com/srwaggon/minecraft-roguelike/wiki/Filters)
