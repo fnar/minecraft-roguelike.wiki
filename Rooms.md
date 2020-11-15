@@ -37,7 +37,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   "overrides": ["ROOMS"],
   "rooms": [
     {"level": [2], "frequency ": "single", "type": "PRISON", "count": 3},
-    {"level": [4], "frequency ": "single", "type": "NETHERFORT", "count": 3},
+    {"level": [4], "frequency ": "single", "type": "FORTRESS", "count": 3},
     {"level": [4], "frequency ": "single", "type": "OBSIDIAN", "count": 1},
     {"level": [4], "frequency ": "single", "type": "DARKHALL", "count": 1},
 
@@ -56,7 +56,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
     {"level": [0, 1, 2, 3, 4], "frequency ": "single", "type": "BRICK", "spawnerId": "BLAZE", "count": 1},
     {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "BRICK", "spawnerId": "ENDERMAN", "weight": 1},
     {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "NETHER", "weight": 15},
-    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "NETHERFORT", "weight": 5},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "FORTRESS", "weight": 5},
 
     {"level": [0, 1, 2, 3, 4], "frequency ": "secret", "type": "REWARD", "count": 1},
 
