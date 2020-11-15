@@ -4,7 +4,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 
 * Object
   * **type**: `String` - Room type
-  * **frequency**: `String` - "single", "random", or "secret"
+  * **frequency**: `String` - `single`, `random`, or `secret`
     * **single**: will spawn once
     * **random**: will be selected using weighted randomness
     * **secret**: will be added if space is found behind a corridor segment that supports secret rooms
