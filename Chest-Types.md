@@ -28,6 +28,7 @@ These unfortunately cannot yet be specified in settings, but are referenced from
 ## Custom
 Custom Chest Types can be specified in both loot rules and inside of rooms. An example of creating a custom loot type looks like this:
 
+### Loot Rule creating a custom Chest Type
 Here is a loot rule that creates a chest type of `FOO`, and adds a level-2 tool to each chest of type `FOO` on the first floor of the dungeon.
 ```json
 {
@@ -43,4 +44,17 @@ Here is a loot rule that creates a chest type of `FOO`, and adds a level-2 tool 
 }
 ```
 
-Custom Room
+### Rooms setting using a custom Chest Type
+
+Although very basic, here is an example of a rooms setting which utilised the custom Chest Type `FOO` and places chests of that type in the `REWARD` rooms on each floor. Note that `FOO` chests will spawn in every `REWARD` room in the dungeon, one on each floor, but only the `FOO` chest on the first floor (floor 0) will contain anything as is defined by the loot rule above.
+```json
+{
+  "name": "rooms:generic",
+  "overrides": ["ROOMS"],
+  "rooms": [
+    {"level": [0, 1, 2, 3, 4], "frequency": "single", "type": "REWARD", "count": 1, "chestType": "FOO"},
+    {"level": [0, 1, 2, 3, 4], "frequency": "random", "type": "CORNER", "weight": 10},
+    {"level": [0, 1, 2, 3, 4], "frequency": "random", "type": "DARKHALL", "weight": 10}
+  ]
+}
+```
