@@ -26,7 +26,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   "type": "BRICK",
   "count": 1,
   "spawnerId": "BLAZE",
-  "treasureType": "COMMON"
+  "chestType": "COMMON"
 },
 ```
 
