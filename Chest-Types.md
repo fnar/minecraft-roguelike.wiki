@@ -24,3 +24,23 @@ The following explains what's included in these chest types by default
 These unfortunately cannot yet be specified in settings, but are referenced from rooms.
 * `COMMON` chests can manifest as one of any of [`ARMOUR`, `BLOCKS`, `EMPTY`, `FOOD`, `REWARD`, `SUPPLIES`, `TOOLS`, `WEAPONS`]
 * `RARE` chests can manifest as one of any of [`ARMOUR`, `ENCHANTING`, `POTIONS`, `ORE`, `REWARD`, `TOOLS`, `WEAPONS`]
+
+## Custom
+Custom Chest Types can be specified in both loot rules and inside of rooms. An example of creating a custom loot type looks like this:
+
+Here is a loot rule that creates a chest type of `FOO`, and adds a level-2 tool to each chest of type `FOO` on the first floor of the dungeon.
+```json
+{
+  "name": "loot_rules:generic",
+  "loot_rules": [
+    {
+      "level": 0, "type": "FOO", "each": true, "quantity": 1,
+      "loot": [
+        {"data": {"type": "tool", "level": 2}, "weight": 1}
+      ]
+    }
+  ]
+}
+```
+
+Custom Room
