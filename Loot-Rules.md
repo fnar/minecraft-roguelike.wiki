@@ -3,7 +3,7 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
 ## Loot Rule Structure
 
 * Object
-  * "type" : String - Treasure Type
+  * "type" : String - Treasure Type (see [Chest Types](Chest-Types) for options)
   * "loot" : Array - [Loot Item](Loot-Items)
   * "quantity" : Integer (Number of items to add)
   * "each" : Boolean - If true, then this rule will add 'quantity' loot to each chest of this type. otherwise the specified 'quantity' will be distributed among all the chests of the type specified
