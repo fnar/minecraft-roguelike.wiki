@@ -1,5 +1,3 @@
-## Chest Types
-
 The following explains what's included in these chest types by default
 
 * `ARMOUR` : A piece of armour and some consumables
