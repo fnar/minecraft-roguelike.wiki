@@ -11,6 +11,21 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
     * Integer - 0-4 the dungeon level that this rule targets
     * Array - of levels
 
+### Example Loot Rule
+```json
+{
+  "name": "loot_rules:generic",
+  "loot_rules": [
+    {
+      "level": 2, "type": "TOOLS", "each": true, "quantity": 1,
+      "loot": [
+        {"data": {"type": "tool", "level": 2}, "weight": 1}
+      ]
+    }
+  ]
+}
+```
+
 ## Loot table
 
 * Object
