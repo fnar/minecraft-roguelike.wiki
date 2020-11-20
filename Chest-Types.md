@@ -1,5 +1,9 @@
-The following explains what's included in these chest types by default
+Chest types are used to link the contents of a chest to rooms that use that chest type. Arbitrary chest types can be used by providing any name you wish so long as it links between a loot rule and a room.
 
+## Defaults
+Default chest types have been provided for convenience. These are used in many of the rooms and in the built-in loot tables. These are also used as fallbacks when no chest type is defined for a given room (as specified by the [Room Types](Room-Types)).
+
+The following explains what's included in these chest types by default
 * `ARMOUR` : A piece of armour and some consumables
 * `WEAPONS` : A weapon and some consumables
 * `BLOCKS` : A few stacks of blocks
