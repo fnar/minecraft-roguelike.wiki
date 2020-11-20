@@ -4,7 +4,7 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
 
 * Object
   * "type" : String - Treasure Type
-  * "loot" : Array - [Loot Item](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Items)
+  * "loot" : Array - [Loot Item](Loot-Items)
   * "quantity" : Integer (Number of items to add)
   * "each" : Boolean - If true, then this rule will add 'quantity' loot to each chest of this type. otherwise the specified 'quantity' will be distributed among all the chests of the type specified
   * "level" : 
