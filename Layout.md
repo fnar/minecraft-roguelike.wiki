@@ -18,4 +18,4 @@ Generators:
 
 ## Scatter
 
-* Array: (Integer) minimum distance between rooms. Larger numbers result in longer hallways
+* Array: (Integer) minimum distance between rooms. Larger numbers result in longer hallways (set to a minimum of 12. Lower values are ignored.)
