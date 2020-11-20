@@ -16,7 +16,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   * **spawnerId** (optional): `String` - Name of a matching SpawnerSetting
     * See [Spawners](Spawner-Settings)
     * Defaults mobs are set by [room type](Room-Types) if no spawnerId is provided
-  * **chestType** (optional): `String` - Name for the types of treasure chests that should be used when generating chests in this room
+  * **chestType** (optional): `String` - Name for the types of treasure chests that should be used when generating chests in this room (see [Chest Types](Chest-Types) for options)
 
 ### Example RoomSetting
 ```json
