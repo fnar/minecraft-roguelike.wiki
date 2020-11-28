@@ -10,6 +10,42 @@ If a base is not selected then your primary and secondary blocksets will be laye
   - "base" : String - Theme name
   - "primary" : [BlockSet](BlockSets) - Main structural walls
   - "secondary" : [BlockSet](BlockSets) - Decorative feature walls
+  - "levels": integer | [integer...] - Either a single number for the level, or an array of levels where this theme should appear. Values of 0-4 are accepted (e.g. [0,1,2,3,4]).
+
+### Example Theme
+#### Example 1
+```json
+{
+  "name": "theme:ice",
+  "themes": [{"base": "ICE", "level": [0,1,2,3,4]}]
+}
+```
+##### Example 2
+```json
+{
+  "name": "theme:flesh",
+  "themes": [
+    {
+      "base": "TEMPLE",
+      "level": [0, 1, 2, 3, 4],
+      "primary": {
+        "lightblock": {"name":  "minecraft:glowstone"},
+        "liquid": {"name": "minecraft:water"},
+        "pillar": {"name": "minecraft:bone_block"},
+        "walls": {"name": "charm:rotten_flesh_block", "meta": 0},
+        "floor": {"name": "thaumcraft:flesh_block"}
+      },
+      "secondary": {
+        "lightblock": {"name":  "minecraft:glowstone"},
+        "liquid": {"name": "minecraft:water"},
+        "pillar": {"name": "minecraft:bone_block"},
+        "walls": {"name": "charm:rotten_flesh_block", "meta": 0},
+        "floor": {"name": "thaumcraft:flesh_block"}
+      }
+    }
+  ]
+}
+```
 
 ## Base Theme
 
