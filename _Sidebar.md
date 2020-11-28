@@ -4,7 +4,7 @@
 [Config](Config-File)  
 [Commands](Commands)  
 [Dev Notes](Dev-Notes)  
-- **[Dungeon Settings](Dungeon-Settings)**
+- [Dungeon Settings](Dungeon-Settings)
   - [Criteria](Criteria)
   - [Filters](Filters)
   - [Layout](Layout)
