@@ -4,20 +4,20 @@
 [Dev Notes](Dev-Notes)  
 **[Dungeon Settings](Dungeon-Settings)**
 * [Criteria](Criteria)
-* [Tower](Tower-Settings)
-* [Overrides](Overrides)
+* [Filters](Filters)
 * [Layout](Layout)
-* [Themes](Themes)
-  * [BlockSets](BlockSets)
-  * [BlockFactory](BlockFactory)
 * [Loot](Loot-Rules)
-  * [Items](Loot-Items)
   * [Chest Types](Chest-Types)
+  * [Items](Loot-Items)
+* [Overrides](Overrides)
 * [Rooms](Rooms)
   * [Room Types](Room-Types)
 * [Segments](Segments)
 * [Spawners](Spawner-Settings)
-* [Filters](Filters)
+* [Themes](Themes)
+  * [BlockFactory](BlockFactory)
+  * [BlockSets](BlockSets)
+* [Tower](Tower-Settings)
 
 **[Config](Config-File)**  
 **[Commands](Commands)**  
