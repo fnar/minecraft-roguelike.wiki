@@ -8,9 +8,10 @@
   - [Criteria](Criteria)
   - [Filters](Filters)
   - [Layout](Layout)
-  - [Loot](Loot-Rules)
+  - [Loot Rules](Loot-Rules)
     - [Chest Types](Chest-Types)
     - [Items](Loot-Items)
+  - [Loot Tables](Loot-Tables]
   - [Overrides](Overrides)
   - [Rooms](Rooms)
     - [Room Types](Room-Types)
