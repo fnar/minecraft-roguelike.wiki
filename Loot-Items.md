@@ -22,7 +22,7 @@ Loot is the value of the ''data'' field in a Weighted Loot object. These values 
   
 ## Builtin Randomizers
 
-### Mixture
+### Mixtures
 
 * Object:
   * Type: String - "mixture"
@@ -41,13 +41,37 @@ Loot is the value of the ''data'' field in a Weighted Loot object. These values 
   * COFFEE: Mining, run speed
   * AURA: glowing
 
+#### Example Mixture Loot Items
+
+```json
+{"name": "stout", "type": "mixture"}
+```
+```json
+{"name": "vile", "type": "mixture"}
+```
+```json
+{"name": "stamina", "type": "mixture"}
+```
+
 ### Armour, Weapon, Tool
 
 These are the common equipment pieces which may or may not be enchanted. Quality and enchantment levels are influenced by the specified level. 
 
 * Object
   * type: String - "armour" or "weapon" or "tool"
-  * level: Integer - 0-4 
+  * level: Integer - Required, Accepts values inclusive [0-4]
+  * quality: String - Optional, one of Quality ("wood", "stone", "iron", "gold", "diamond")
+
+#### Example Equipment Loot Items
+```json
+{"type": "armour", "level": 0}
+```
+```json
+{"type": "weapon", "level": 0, "ench": true}
+```
+```json
+{"type": "tool", "level": 0, "quality": "wood"}
+```
 
 ### Specialty
 
