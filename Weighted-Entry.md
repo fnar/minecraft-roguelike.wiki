@@ -4,5 +4,5 @@ The shape of the data depends on what the item being weighted is, for example [L
 
 ## Example Weighted Entry
 ```json
-{"weight": 1, "data": { ... }}
+{"weight": 1, "data": {"name": "minecraft:wheat"}}
 ```
