@@ -11,6 +11,14 @@ Loot is the value of the ''data'' field in a Weighted Loot object. These values 
   * "nbt": Object or String
     * String - [NBT String](https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags)
     * Object - [NBT](https://github.com/Greymerk/minecraft-roguelike/wiki/NBT)
+
+### Example Basic Loot Item
+```json
+{"name": "minecraft:wheat"}
+```
+```json
+{"name": "minecraft:stone", "meta": 0, "min": 4, "max": 16}
+```
   
 ## Builtin Randomizers
 
