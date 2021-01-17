@@ -44,13 +44,13 @@ Loot is the value of the ''data'' field in a Weighted Loot object. These values 
 #### Example Mixture Loot Items
 
 ```json
-{"name": "stout", "type": "mixture"}
+{"type": "mixture", "name": "stout"}
 ```
 ```json
-{"name": "vile", "type": "mixture"}
+{"type": "mixture", "name": "vile"}
 ```
 ```json
-{"name": "stamina", "type": "mixture"}
+{"type": "mixture", "name": "stamina"}
 ```
 
 ### Armour, Weapon, Tool
