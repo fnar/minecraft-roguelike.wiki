@@ -19,7 +19,9 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
     {
       "level": 2, "type": "TOOLS", "each": true, "quantity": 1,
       "loot": [
-        {"data": {"type": "tool", "level": 2}, "weight": 1}
+        {"weight": 5, "data": {"name": "minecraft:dirt", "meta": 0, "min": 16, "max": 32}},
+        {"weight": 1, "data": {"type": "enchanted_book", "ench": 10}},
+        {"weight": 1, "data": {"type": "tool", "level": 2}}
       ]
     }
   ]
