@@ -91,4 +91,14 @@ Specialty items are the named variants of equipment, such as Surplus Pantaloons
   - level: Integer - 0-4
 
 
+#### Example Specialty Item Loot
+```json
+{"type": "specialty", "level": 3}
+```
+```json
+{"type": "specialty", "equipment": "helmet", "level": 0}
+```
+```json
+{"type": "specialty", "equipment": "sword", "quality": "iron", "level": 1}
+```
 
