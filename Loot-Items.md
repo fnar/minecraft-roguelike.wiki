@@ -1,16 +1,16 @@
-Loot is the value of the ''data'' field in a Weighted Loot object. These values may be basic items, or various kinds of specialized loot providers. 
+Loot is the value of the ''data'' field in a [Weighted](Weighted-Entry) Loot object. These values may be basic items, or various kinds of specialized loot providers. 
 
 ## Basic Loot item
 
-* Object: 
-  * "name": String - Item/Block name
-  * "meta": int - Item damage/metadata
-  * "min": int - min stack size
-  * "max": int - max stack size
-  * "ench" : int - level of random enchants (same mechanism as enchanting table)
-  * "nbt": Object or String
-    * String - [NBT String](https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags)
-    * Object - [NBT](https://github.com/Greymerk/minecraft-roguelike/wiki/NBT)
+- Object: 
+  - "name": String - Item/Block name
+  - "meta": int - Item damage/metadata
+  - "min": int - min stack size
+  - "max": int - max stack size
+  - "ench" : int - level of random enchants (same mechanism as enchanting table)
+  - "nbt": Object or String
+    - String - [NBT String](https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags)
+    - Object - [NBT](NBT)
 
 ### Example Basic Loot Item
 ```json
@@ -24,22 +24,22 @@ Loot is the value of the ''data'' field in a Weighted Loot object. These values 
 
 ### Mixtures
 
-* Object:
-  * Type: String - "mixture"
-  * Name: String - Mixture name as a String
+- Object:
+  - Type: String - "mixture"
+  - Name: String - Mixture name as a String
 
-* Mixture Names
-  * VILE: Random effects
-  * LAUDANUM: Regen, nausia, fatigue, weakness, slowness
-  * TEQUILA: Strength, fatigue
-  * MOONSHINE: Damage, blindness, resistance
-  * ABSINTHE: Poison, night vision, jump
-  * RAGE: Strength, blindness, wither
-  * STOUT: Regen, resistance, saturation
-  * STAMINA: Saturation, jump, resistance
-  * NECTAR: resistance, health
-  * COFFEE: Mining, run speed
-  * AURA: glowing
+- Mixture Names
+  - VILE: Random effects
+  - LAUDANUM: Regen, nausia, fatigue, weakness, slowness
+  - TEQUILA: Strength, fatigue
+  - MOONSHINE: Damage, blindness, resistance
+  - ABSINTHE: Poison, night vision, jump
+  - RAGE: Strength, blindness, wither
+  - STOUT: Regen, resistance, saturation
+  - STAMINA: Saturation, jump, resistance
+  - NECTAR: resistance, health
+  - COFFEE: Mining, run speed
+  - AURA: glowing
 
 #### Example Mixture Loot Items
 
@@ -57,17 +57,17 @@ Loot is the value of the ''data'' field in a Weighted Loot object. These values 
 
 These are the common equipment pieces which may or may not be enchanted. Quality and enchantment levels are influenced by the specified level. 
 
-* Object
-  * type: String - "armour" or "weapon" or "tool"
-  * level: Integer - Required, Accepts values inclusive [0-4]
-  * quality: String - Optional Quality as a String
+- Object
+  - type: String - "armour" or "weapon" or "tool"
+  - level: Integer - Required, Accepts values inclusive [0-4]
+  - quality: String - Optional Quality as a String
 
-Quality values
-- "wood"
-- "stone"
-- "iron"
-- "gold"
-- "diamond"
+- Quality values
+  - "wood"
+  - "stone"
+  - "iron"
+  - "gold"
+  - "diamond"
 
 #### Example Equipment Loot Items
 ```json
@@ -84,11 +84,11 @@ Quality values
 
 Specialty items are the named variants of equipment, such as Surplus Pantaloons
 
-* Object
-  * type: String - "specialty"
-  * equipment: String - "sword", "bow", "helmet", "chest", "legs", "feet", "pick", "axe", "shovel" 
-  * quality: String - "wood", "stone", "iron", "gold", "diamond"
-  * level: Integer - 0-4
+- Object
+  - type: String - "specialty"
+  - equipment: String - "sword", "bow", "helmet", "chest", "legs", "feet", "pick", "axe", "shovel" 
+  - quality: String - "wood", "stone", "iron", "gold", "diamond"
+  - level: Integer - 0-4
 
 
 
