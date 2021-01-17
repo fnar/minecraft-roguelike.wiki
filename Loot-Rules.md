@@ -2,14 +2,14 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
 
 ## Loot Rule Structure
 
-* Object
-  * "type" : String - Treasure Type (see [Chest Types](Chest-Types) for options)
+* [Object](https://www.w3schools.com/js/js_json_objects.asp)
+  * "type" : [String](https://www.w3schools.com/js/js_json_datatypes.asp) - Treasure Type (see [Chest Types](Chest-Types) for options)
   * "loot" : [Array](https://www.w3schools.com/js/js_json_arrays.asp) - [Weighted Entry](Weighted-Entry)<[Loot Item](Loot-Items)>
-  * "quantity" : Integer (Number of items to add)
-  * "each" : Boolean - If true, then this rule will add 'quantity' loot to each chest of this type. otherwise the specified 'quantity' will be distributed among all the chests of the type specified
+  * "quantity" : [Integer](https://www.w3schools.com/js/js_json_datatypes.asp) (Number of items to add)
+  * "each" : [Boolean](https://www.w3schools.com/js/js_json_datatypes.asp) - If true, then this rule will add 'quantity' loot to each chest of this type. otherwise the specified 'quantity' will be distributed among all the chests of the type specified
   * "level" : 
-    * Integer - 0-4 the dungeon level that this rule targets
-    * Array - of levels
+    * [Integer](https://www.w3schools.com/js/js_json_datatypes.asp) - 0-4 the dungeon level that this rule targets
+    * [Array](https://www.w3schools.com/js/js_json_arrays.asp) - of levels
 
 ### Example Loot Rule
 ```json
