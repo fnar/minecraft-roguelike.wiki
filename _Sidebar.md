@@ -5,6 +5,8 @@
 [Commands](Commands)  
 [Dev Notes](Dev-Notes)  
 - [Dungeon Settings](Dungeon-Settings)
+  - [Name](Name)
+  - [Inherit](Inherit)
   - [Criteria](Criteria)
   - [Filters](Filters)
   - [Layout](Layout)
