@@ -89,7 +89,19 @@ These are the common equipment pieces which may or may not be enchanted. Quality
 - Object
   - type: String - "armour" or "weapon" or "tool"
   - level: Integer - Required, Accepts values inclusive [0-4]
-  - quality: String - Optional Quality as a String
+  - equipment: String - Optional, one Equipment as String (see table)
+  - quality: String - Optional, one Quality as a String (see table)
+
+- Equipment values
+  - "bow"
+  - "sword"
+  - "helmet"
+  - "chest"
+  - "legs"
+  - "feet"
+  - "pick"
+  - "axe"
+  - "shovel"
 
 - Quality values
   - "wood"
