@@ -1,9 +1,8 @@
 # Roguelike Dungeons Wiki
 
-# [Frequently Asked Questions](https://github.com/srwaggon/minecraft-roguelike/wiki/Frequently-Asked-Questions)
+Here you can learn how to configure your [Dungeon Settings](Dungeon-Settings) to customize what dungeons spawn.
 
-# Example Settings
-Examples of dungeon settings can be found within the repository: https://github.com/srwaggon/minecraft-roguelike/tree/master/run/config/roguelike_dungeons/settings.
+# [Frequently Asked Questions](https://github.com/srwaggon/minecraft-roguelike/wiki/Frequently-Asked-Questions)
  
 # External resources
 * http://json.org/ Json Reference
