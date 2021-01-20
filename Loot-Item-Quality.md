@@ -1,0 +1,6 @@
+- Quality values
+  - "wood"
+  - "stone"
+  - "iron"
+  - "gold"
+  - "diamond"
