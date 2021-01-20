@@ -1,0 +1,10 @@
+- Equipment values
+  - "bow"
+  - "sword"
+  - "helmet"
+  - "chest"
+  - "legs"
+  - "feet"
+  - "pick"
+  - "axe"
+  - "shovel"
