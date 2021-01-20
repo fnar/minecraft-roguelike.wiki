@@ -25,12 +25,10 @@ Loot is the value of the ''data'' field in a [Weighted](Weighted-Entry) Loot obj
 These extend the regular loot items, providing some ease and sane defaults for accessing items.
 
 Types:
-- potion
-- mixture
-- weapon
-- specialty
-- novelty
-- tool
-- armour
-- enchanted_book
+- [Enchanted Books](Enchanted-Book-Loot-Items)
+- [Equipment](Equipment-Loot-Items)
+- [Mixture](Mixture-Loot-Items)
+- [Novelty](Novelty-Loot-Items)
+- [Potions](Potion-Loot-Items)
+- [Specialty](Specialty-Loot-Items)
 
