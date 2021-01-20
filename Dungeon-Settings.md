@@ -1,4 +1,6 @@
-Add customization files to `_config/roguelike_dungeons/settings/*`. Roguelike Dungeons will load files inside of subdirectories recursively. This enables settings files to be be organized by concern, e.g. `loot/`, or `undead/`.
+Add customization files to `_config/roguelike_dungeons/settings/*`. 
+
+Roguelike Dungeons will load files inside of subdirectories recursively. This enables settings files to be be organized by concern, e.g. `loot/`, or `undead/`.
 
 ## Structure
 * "name" : String - required - "[domain:]path" if no domain is specified it is set to "default"
@@ -19,4 +21,4 @@ Add customization files to `_config/roguelike_dungeons/settings/*`. Roguelike Du
 * "filters" : Array - see [filters](Filters)
 
 ## Examples
-See examples [here](https://github.com/srwaggon/fnarpack_server/tree/master/config/roguelike_dungeons/settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
+See examples [here](https://github.com/srwaggon/minecraft-roguelike/tree/master/roguelike-core/src/main/resources/settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
