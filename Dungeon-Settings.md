@@ -12,7 +12,7 @@ Roguelike Dungeons will load files inside of subdirectories recursively. This en
   - "filters" : Array - see [filters](Filters)
   - "lootRules" : Array - see [Loot Rules](Loot-Rules)
   - "lootTables" : Array - see [Loot Tables](Loot-Tables)
- - "layouts" : Array - see [Layout](Layout#layouts)
+  - "layouts" : Array - see [Layout](Layout#layouts)
   - "numRooms" : Array - see [num_rooms](Layout#num-rooms)
   - "scatter" : Array - see [scatter](Layout#scatter)
   - "rooms" : Array - see [rooms](Rooms)
