@@ -1,6 +1,6 @@
 # Roguelike Dungeons Wiki
 
-Here you can learn how to configure your [Dungeon Settings](Dungeon-Settings) to customize what dungeons spawn.
+Here you can learn how to customize dungeons appearances, spawn criteria, and loot via [Dungeon Settings](Dungeon-Settings).
 
 # [Frequently Asked Questions](https://github.com/srwaggon/minecraft-roguelike/wiki/Frequently-Asked-Questions)
  
