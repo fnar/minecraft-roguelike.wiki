@@ -23,8 +23,8 @@ The following explains what's included in these chest types by default
 
 ## Treasure Sets
 These unfortunately cannot yet be specified in settings, but are referenced from rooms.
-* `COMMON` chests can manifest as one of any of [`ARMOUR`, `BLOCKS`, `EMPTY`, `FOOD`, `REWARD`, `SUPPLIES`, `TOOLS`, `WEAPONS`]
-* `RARE` chests can manifest as one of any of [`ARMOUR`, `ENCHANTING`, `POTIONS`, `ORE`, `REWARD`, `TOOLS`, `WEAPONS`, `VANILLA`, `WEAPONS`]
+* `COMMON` chests can manifest as one of any of [`ARMOUR`, `BLOCKS`, `FOOD`, `SUPPLIES`, `TOOLS`, `VANILLA`, `WEAPONS`]
+* `RARE` chests can manifest as one of any of [`ARMOUR`, `ENCHANTING`, `POTIONS`, `ORE`, `REWARD`, `TOOLS`, `VANILLA`, `WEAPONS`]
 
 ## Custom
 Custom Chest Types can be specified in both loot rules and inside of rooms. An example of creating a custom loot type looks like this:
