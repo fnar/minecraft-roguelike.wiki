@@ -19,12 +19,11 @@ The following explains what's included in these chest types by default
 - `SUPPLIES` : Various bits and bobs, often includes seeds and saplings
 - `TOOLS` : A tool and some ore
 - `WEAPONS` : A weapon and some consumables
-- `VANILLA` : Nothing by default
 
 ## Treasure Sets
 These unfortunately cannot yet be specified in settings, but are referenced from rooms.
-* `COMMON` chests can manifest as one of any of [`ARMOUR`, `BLOCKS`, `FOOD`, `SUPPLIES`, `TOOLS`, `VANILLA`, `WEAPONS`]
-* `RARE` chests can manifest as one of any of [`ARMOUR`, `ENCHANTING`, `POTIONS`, `ORE`, `REWARD`, `TOOLS`, `VANILLA`, `WEAPONS`]
+* `COMMON` chests can manifest as one of any of [`ARMOUR`, `BLOCKS`, `FOOD`, `SUPPLIES`, `TOOLS`, `WEAPONS`]
+* `RARE` chests can manifest as one of any of [`ARMOUR`, `ENCHANTING`, `POTIONS`, `ORE`, `REWARD`, `TOOLS`, `WEAPONS`]
 
 ## Custom
 Custom Chest Types can be specified in both loot rules and inside of rooms. An example of creating a custom loot type looks like this:
