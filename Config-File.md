@@ -28,23 +28,33 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
   * If set to false, precious blocks like diamond/gold/lapis blocks will be omitted from dungeon generation. (unless included by a theme)
 * random=false
   * make dungeon generation absurdly random.
-* rogueSpawners=true
+- rogueSpawners=true
   * enable modded control over spawners. Otherwise vanilla spawners (with vanilla custom metadata) are used.
-* spawnChance=1.0
+- spawnChance=1.0
   * This is a percentage between 0.0 - 1.0 (effectively 0-100%) of whether a dungeon will or will not generate once a chunk has been elected as a "dungeon chunk."
-* spawnFrequency=10
-  * This value effectively determines how spread apart the dungeons are. A lower value here produces a higher occurrence of dungeons, whereas a higher value produces dungeons less frequently. A roughly inverse logarithmic scale value. see table below
-* upperLimit=100
+- spawnFrequency=10
+  - This value determines the spread of dungeons.
+  - You can think of it as how many chunks should be between them (then a *3 is applied).
+  - Unintuitively, a lower value here produces a higher occurrence of dungeons, whereas a higher value produces dungeons less frequently. A roughly inverse logarithmic scale value. This is due to poor naming that will be corrected eventually.
+  - See table below.
+- upperLimit=100
   * Adjust the upper limit on dungeon surface spawning (the tower)
 
 
 ## Spawn Frequency Table
 
-Based on a python simulation of how many dungeons would spawn in a 300 chunk square area (4800 blocks) given different values for frequency.
+This number is higher than it would be in the actual game as dungeons can fail to generate due to biome constraints or proximity to other structures.
 
-This is also assuming that every biome can support the dungeons, which is not the case. So this number is higher than it would be in the actual game.
+You can loosely calculate how many dungeons you'll encounter as 
+`# of Dungeons` = `# of chunks` / (3*`spawnFrequency`)^2. 
 
-You can loosely calculate how many dungeons you'll encounter as # of Dungeons = # of chunks / (3*spawnFrequency)^2. For example, across 10000 chunks (rectangle bound by 1600 blocks in each direction from a given point), you'll encounter 1111 dungeons with a spawn Frequency of 1, 278 with a spawn frequency of 2, , 123 with a spawn frequency of 3, 44 with a spawnFrequency of 5, 11 with a spawn frequency of 10, and 2.7 with a spawn frequency of 20.
+For example, across 10000 chunks (rectangle bound by 1600 blocks in each direction from a given point), you'll encounter
+1111 dungeons with a spawn Frequency of 1,  
+278 with a spawn frequency of 2,  
+123 with a spawn frequency of 3,  
+44 with a spawnFrequency of 5,  
+11 with a spawn frequency of 10,  
+and 2.7 with a spawn frequency of 20.  
 
 | Spawn Frequency Value | Dungeons generated per 10000 chunks |
 |:-|:-|
