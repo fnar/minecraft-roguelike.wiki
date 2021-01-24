@@ -44,55 +44,14 @@ Based on a python simulation of how many dungeons would spawn in a 300 chunk squ
 
 This is also assuming that every biome can support the dungeons, which is not the case. So this number is higher than it would be in the actual game.
 
-|Spawn Frequency Value|Dungeons generated|
+You can loosely calculate how many dungeons you'll encounter as # of Dungeons = # of chunks / (3*spawnFrequency)^2. For example, across 10000 chunks (rectangle bound by 1600 blocks in each direction from a given point), you'll encounter 1111 dungeons with a spawn Frequency of 1, 278 with a spawn frequency of 2, , 123 with a spawn frequency of 3, 44 with a spawnFrequency of 5, 11 with a spawn frequency of 10, and 2.7 with a spawn frequency of 20.
+
+| Spawn Frequency Value | Dungeons generated per 10000 chunks |
 |:-|:-|
-|1| 5666|
-|2| 2514|
-|3| 1117|
-|4| 675|
-|5| 342|
-|6| 246|
-|7| 199|
-|8| 136|
-|9| 143|
-|10| 100|
-|11| 69|
-|12| 69|
-|13| 41|
-|14| 60|
-|15| 37|
-|16| 46|
-|17| 33|
-|18| 29|
-|19| 22|
-|20| 17|
-|21| 18|
-|22| 17|
-|23| 23|
-|24| 18|
-|25| 16|
-|26| 15|
-|27| 12|
-|28| 13|
-|29| 10|
-|30| 12|
-|31| 8|
-|32| 4|
-|33| 11|
-|34| 9|
-|35| 8|
-|36| 9|
-|37| 8|
-|38| 3|
-|39| 12|
-|40| 5|
-|41| 3|
-|42| 2|
-|43| 4|
-|44| 12|
-|45| 8|
-|46| 1|
-|47| 2|
-|48| 3|
-|49| 2|
-|50| 2|
+| 1 | 1111 |
+| 2 | 278 |
+| 3 | 123 |
+| 4 | 69 (nice) |
+| 5 | 44|
+| 10 | 11 |
+| 20 | 2.7 |
