@@ -34,7 +34,7 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
   * This is a percentage between 0.0 - 1.0 (effectively 0-100%) of whether a dungeon will or will not generate once a chunk has been elected as a "dungeon chunk."
 - spawnFrequency=10
   - This value determines the spread of dungeons.
-  - You can think of it as how many chunks should be between them (then a *3 is applied).
+  - Essentially 1 dungeon every (`spawnFrequency`*`spawnFrequency`) chunks.
   - Unintuitively, a lower value here produces a higher occurrence of dungeons, whereas a higher value produces dungeons less frequently. A roughly inverse logarithmic scale value. This is due to poor naming that will be corrected eventually.
   - See table below.
 - upperLimit=100
