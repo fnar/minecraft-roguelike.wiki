@@ -48,11 +48,11 @@ This number is higher than it would be in the actual game as dungeons can fail t
 You can loosely calculate how many dungeons you'll encounter as 
 `# of Dungeons` = `# of chunks` / (3*`spawnFrequency`)^2. 
 
-For example, across 10000 chunks (rectangle bound by 1600 blocks in each direction from a given point), you'll encounter
+For example, across 10000 chunks (100 chunk square area -- rectangle bound by 1600 blocks in each direction from a given point), you'll encounter
 1111 dungeons with a spawn Frequency of 1,  
 278 with a spawn frequency of 2,  
 123 with a spawn frequency of 3,  
-44 with a spawnFrequency of 5,  
+44 with a spawn Frequency of 5,  
 11 with a spawn frequency of 10,  
 and 2.7 with a spawn frequency of 20.  
 
