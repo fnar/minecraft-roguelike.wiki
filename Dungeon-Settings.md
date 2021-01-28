@@ -1,5 +1,8 @@
 Add customization files to `_config/roguelike_dungeons/settings/*`. 
 
+## Examples
+See examples [here](https://github.com/srwaggon/minecraft-roguelike/tree/master/roguelike-core/src/main/resources/settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
+
 ## Directory Structure
 Roguelike Dungeons will load files inside of subdirectories recursively. This enables settings files to be be organized by concern, e.g. `loot/`, or `undead/`.
 
@@ -16,9 +19,6 @@ e.g.
 - `lycanite/modded/lycanites_mobs/dungeons/`
 - `dreams/modded/roguelike_adventures_and_dungeons/loot/`
 - `adam/modded/mc_eternal/dungeons/`
-
-## Examples
-See examples [here](https://github.com/srwaggon/minecraft-roguelike/tree/master/roguelike-core/src/main/resources/settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
 
 ## Structure
 - Object
