@@ -1,6 +1,21 @@
 Add customization files to `_config/roguelike_dungeons/settings/*`. 
 
+## Directory Structure
 Roguelike Dungeons will load files inside of subdirectories recursively. This enables settings files to be be organized by concern, e.g. `loot/`, or `undead/`.
+
+Configurations should ideally be namespaced via a directory structure, both to make separation and updating older packs easy.  
+For example, packs you download from me will have namespaces like  
+- `fnar/vanilla/loot/` to contain loot settings for vanilla loot made by me.
+- `fnar/modded/ebwizardry/loot/` to contain loot settings for modded loot from Electroblob's Wizardry made by me.
+- `fnar/modded/ice_and_fire/spawners/` to contain spawners for modded entity spawners from Ice and Fire made by me.
+- `fnar/modded/lycanites_mobs/dungeons/` to contain dungeon settings built around Lycanite's Mobs made by me.
+
+Your loot settings should contain a similar directory structure,
+e.g.
+- `greymerk/vanilla/themes/`
+- `lycanite/modded/lycanites_mobs/dungeons/`
+- `dreams/modded/roguelike_adventures_and_dungeons/loot/`
+- `adam/modded/mc_eternal/dungeons/`
 
 ## Examples
 See examples [here](https://github.com/srwaggon/minecraft-roguelike/tree/master/roguelike-core/src/main/resources/settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
