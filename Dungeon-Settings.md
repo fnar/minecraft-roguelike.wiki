@@ -1,7 +1,10 @@
 Add customization files to `_config/roguelike_dungeons/settings/*`. 
 
 ## Examples
-See examples [here](https://github.com/srwaggon/minecraft-roguelike/tree/master/roguelike-core/src/main/resources/settings). Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
+See the examples here:
+https://github.com/fnar/minecraft-roguelike-settings  
+
+Settings files can have any name, though the file extension `.json` is recommended to make the file easier to edit in tools like IntelliJ, VSCode, Atom, or even the infamous Notepad++.
 
 ## Structure
 - Object
