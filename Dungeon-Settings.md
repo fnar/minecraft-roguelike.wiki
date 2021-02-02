@@ -9,6 +9,7 @@ Settings files can have any name, though the file extension `.json` is recommend
 ## Structure
 - Object
   - "name" : String - required - "[domain:]path" if no domain is specified it is set to "default". See [Name](Name)
+  - "requires" : Array of Strings - a list of mod names as strings that this DungeonSetting depends on.
   - "inherit" : Array - a list of other settings by name. See [Inherit](Inherit)
   - "overrides" : Array - Overrides the specified settings instead of merging. see [Overrides](Overrides)
   - "criteria" : Object - see [Criteria](Criteria)
