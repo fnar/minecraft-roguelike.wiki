@@ -6,10 +6,11 @@
 * **BLAZE**: room with obsidian encased blaze spawner over lava pit
   * default spawner: [`BLAZE`, `LAVASLIME`, `PIGZOMBIE`, `WITHERSKELETON`]
 * **BTEAM**: [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ) by [generikb](https://twitter.com/generikb)
-* **BRICK**: small room with a spawner and chest
-  * default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-  * default chest type: `COMMON`
-* **CAKE**: small room with wood walls and cake
+- **BRICK**: small room with a spawner and chest
+  - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+  - default chest type: `COMMON`
+- **CAKE**: small room with a cake and a chest
+  - default chest type: `FOOD`
 * **CORNER**: tiny room with nothing
 * **CREEPER**: small room with a creeper spawner and trapped chests laced with TNT
   * default spawner: `CREEPER`
