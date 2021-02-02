@@ -2,17 +2,17 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
 
 - `breakIfRequiredModIsMissing`=`true`
   - This configuration handles when a mod declared as 'required' in a DungeonSetting is missing. When this setting is enabled, an error is reported when settings are reloaded. When disabled, settings that are missing their requirements are ignored.
-- dimensionBL=
+- `dimensionBL`=[]
   - Black list of dimensions to exclude (None if left blank)
-- dimensionWL=0
+- `dimensionWL`=0
   - White list of dimensions in which dungeons will spawn (All if left blank)
-- doNaturalSpawn=true
+- `doNaturalSpawn`=`true`
   - If set to false dungeons will not naturally spawn, however may still be spawned in using a command.
-- doNoveltySpawn=true
+- `doNoveltySpawn`=`true`
   - unused at this time.
-- encase=false
+- `encase`=`false`
   - add a solid shell to the dungeon, preventing holes from surrounding caves, ravines, etc.
-- furniture=true
+- `furniture`=`true`
   - add objects such as beds and crafting tables
 - generous=true
   - Whether helpful features like brewing stands, ender chests, enchanting stations, anvils should generate.
