@@ -22,7 +22,7 @@ Settings files can have any name, though the file extension `.json` is recommend
   - "scatter" : Array - see [scatter](Layout#scatter)
   - "rooms" : Array - see [rooms](Rooms)
   - "segments" : Array - see [segments](Segments)
-  - "spawners" : Array - see [spawners](Spawner-Settings)
+  - "spawners" : Array - see [spawners](Spawners)
   - "themes" : Array - see [themes](Themes)
   - "tower" : Object - see [Tower](Tower-Settings)
 
