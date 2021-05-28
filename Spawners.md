@@ -1,4 +1,4 @@
-## Spawner Setting
+## Spawners
 
 A spawner setting maps spawn potentials to a spawner type. Spawn potentials are embedded into the vanilla spawner NBT data.
 
