@@ -29,7 +29,7 @@
   - [Rooms](Rooms)
     - [Room Types](Room-Types)
   - [Segments](Segments)
-  - [Spawners](Spawner)
+  - [Spawners](Spawners)
   - [Themes](Themes)
     - [BlockFactory](BlockFactory)
     - [BlockSets](BlockSets)
