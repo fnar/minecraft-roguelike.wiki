@@ -1,6 +1,6 @@
 The roguelike.cfg file is auto-generated the first time a chunk is loaded. it contains the following fields.
 
-# Default _roguelike.cfg_ file
+## Default _roguelike.cfg_ file
 >breakIfRequiredModIsMissing=true  
 dimensionBL=  
 dimensionWL=0  
@@ -19,6 +19,9 @@ spawnChance=1.0
 spawnFrequency=10  
 spawnMinimumDistanceFromVanillaStructures=50  
 upperLimit=100
+
+
+## Configurations
 
 - breakIfRequiredModIsMissing
   - boolean, default: `true`
