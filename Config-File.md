@@ -1,47 +1,90 @@
 The roguelike.cfg file is auto-generated the first time a chunk is loaded. it contains the following fields.
 
-- `breakIfRequiredModIsMissing`=`true`
+# Default _roguelike.cfg_ file
+>breakIfRequiredModIsMissing=true  
+dimensionBL=  
+dimensionWL=0  
+doBuiltinSpawn=true  
+doNaturalSpawn=true  
+encase=false  
+furniture=true  
+generous=true  
+looting=0.085  
+lowerLimit=60  
+preciousBlocks=true  
+random=false  
+rogueSpawners=true  
+spawnAttempts=10  
+spawnChance=1.0  
+spawnFrequency=10  
+spawnMinimumDistanceFromVanillaStructures=50  
+upperLimit=100
+
+- breakIfRequiredModIsMissing
+  - boolean, default: `true`
   - This configuration handles when a mod declared as 'required' in a DungeonSetting is missing. When this setting is enabled, an error is reported when settings are reloaded. When disabled, settings that are missing their requirements are ignored.
-- `dimensionBL`=
+- dimensionBL
+  - int, default: _blank_
   - Black list of dimensions to exclude (None if left blank)
-- `dimensionWL`=0
+- dimensionWL
+  - int, default: `0`
   - White list of dimensions in which dungeons will spawn (All if left blank)
-- `doBuiltinSpawn`=`true`
+- doBuiltinSpawn
+  - boolean, default: `true`
   - Enables or disables the use of "builtin" default dungeons from within this mod if there are no suitable dungeons configured for a given location when a spawn call is invoked. For example, if the mod asks for a dungeon to spawn in a dessert, but the server manager has not configured any dungeons for desserts, a builtin can be used if this setting is set to true. If this setting is set to false, then simply no dungeon will spawn. 
-- `doNaturalSpawn`=`true`
+- doNaturalSpawn
+  - boolean, default: `true`
   - If set to false dungeons will not naturally spawn, however may still be spawned in using a command.
-- `doNoveltySpawn`=`true`
+- doNoveltySpawn
+  - boolean, default: `true`
   - unused at this time.
-- `encase`=`false`
+- encase
+  - boolean, default: `false`
   - add a solid shell to the dungeon, preventing holes from surrounding caves, ravines, etc.
-- `furniture`=`true`
+- furniture
+  - boolean, default: `true`
   - add objects such as beds and crafting tables
-- generous=true
+- generous
+  - boolean, default: `true`
   - Whether helpful features like brewing stands, ender chests, enchanting stations, anvils should generate.
-- levelMaxRooms=30
+- levelMaxRooms
+  - **_deprecated?_**
+  - int, default: `30`
   - The maximum number of rooms that will spawn in a dungeon
-- levelRange=80
+- levelRange
+  - **_deprecated?_**
+  - int, default: `80`
   - The distance from the stairs dungeon levels will spread
-- levelScatter=10
+- levelScatter
+  - **_deprecated?_**
+  - int, default: `10`
   - how far apart the rooms should be
-- looting=0.085
+- looting
+  - float, default: `0.085`
   - A scale of the probability of mob drops. if set to 0 will require looting enchant to get drops.
-- lowerLimit=60
+- lowerLimit
+  - int, default: `60`
   - Adjust the lower limit on dungeon surface spawning (the tower)
-- preciousBlocks=true
+- preciousBlocks
+  - boolean, default: `true`
   - If set to false, precious blocks like diamond/gold/lapis blocks will be omitted from dungeon generation. (unless included by a theme)
-- random=false
+- random
+  - boolean, default: `false`
   * make dungeon generation absurdly random.
-- rogueSpawners=true
+- rogueSpawners
+  - boolean, default: `true`
   * enable modded control over spawners. Otherwise vanilla spawners (with vanilla custom metadata) are used.
-- spawnChance=1.0
+- spawnChance
+  - float, default: `1.0`
   * This is a percentage between 0.0 - 1.0 (effectively 0-100%) of whether a dungeon will or will not generate once a chunk has been elected as a "dungeon chunk."
-- spawnFrequency=10
+- spawnFrequency
+  - int, default: `10`
   - This value determines the spread of dungeons.
   - Essentially 1 dungeon every (`spawnFrequency`*`spawnFrequency`) chunks.
   - Unintuitively, a lower value here produces a higher occurrence of dungeons, whereas a higher value produces dungeons less frequently. A roughly inverse logarithmic scale value. This is due to poor naming that will be corrected eventually.
   - See table below.
-- upperLimit=100
+- upperLimit
+  - int, default: `100`
   * Adjust the upper limit on dungeon surface spawning (the tower)
 
 
