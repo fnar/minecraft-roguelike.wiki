@@ -15,7 +15,7 @@ Loot rules specify a type of treasure chest and loot to put in it. The loot is r
 ```json
 {
   "name": "loot_rules:generic",
-  "loot_rules": [
+  "lootRules": [
     {
       "level": 2, "type": "TOOLS", "each": true, "quantity": 1,
       "loot": [
