@@ -6,6 +6,8 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
   - Black list of dimensions to exclude (None if left blank)
 - `dimensionWL`=0
   - White list of dimensions in which dungeons will spawn (All if left blank)
+- `doBuiltinSpawn`=`true`
+  - Enables or disables the use of "builtin" default dungeons from within this mod if there are no suitable dungeons configured for a given location when a spawn call is invoked. For example, if the mod asks for a dungeon to spawn in a dessert, but the server manager has not configured any dungeons for desserts, a builtin can be used if this setting is set to true. If this setting is set to false, then simply no dungeon will spawn. 
 - `doNaturalSpawn`=`true`
   - If set to false dungeons will not naturally spawn, however may still be spawned in using a command.
 - `doNoveltySpawn`=`true`
