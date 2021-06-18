@@ -53,38 +53,36 @@ All themes seen in the mod normally are available as base themes which may be in
 
 The available base themes are
 
-* BLING: Random diamond, gold, emerald, lapis blocks.
-* BRICK: Solid brick walls
-* CAVE: Smooth stone and ores with gravel mixed floor
-* CHECKER: Obsidian and Quartz checker pattern, with quartz features
-* CRYPT: Stonebrick
-* DARKHALL: Stone bricks and dark oak highlights
-* DARKOAK: Solid dark oak walls
-* ENDER: Checkered endstone and obsidian
-* ENIICE: Experimental
-* ENIKO2: Broken Stonebrick walls with dark stained clay checkered floors
-* ENIKO: Stonebrick walls with light stained clay checkered floors
-* ENIQUARTZ: Experimental
-* ETHO: Wood walls with grass floors
-* ETHOTOWER: Stained clay and sandstone
-* HOUSE: Stone walls and wooden highlights
-* ICE: Packed ice walls with quartz stairs
-* JUNGLE: Mixed stonebrick with chiselled. Jungle log secondary pillars
-* MINESHAFT: Smooth stone and ores
-* MOSSY: Cobble/mossy walls with silverfish.
-* MUDDY: Broken stonebrick with dirt/soulsand floor
-* NETHER: Netherbrick with netherrack, quartz ore etc.
-* OAK: Stone brick with oak highlights
-* PYRAMID: Sandstone blocks
-* QUARTZ: Solid quartz
-* RAINBOW: Repeating checkered patterns of colored stained clay, with acacia highlights
-* SANDSTONE: Solid sandstone
-* SANDSTONERED: Red sandstone with red sand mixed in
-* SEWER: Stone brick with a lot of mossy brick
-* SNOW: Stonebrick, spruce log and cobble stairs
-* SPRUCE: Stone brick with spruce highlights
-* TEMPLE: Prismarine and sea lanterns
-* TOWER: Broken cobble/brick walls - used in default rogue tower
-
-
-
+- BLING: Random diamond, gold, emerald, lapis blocks.
+- BRICK: Solid brick walls
+- CAVE: Smooth stone and ores with gravel mixed floor
+- CHECKER: Obsidian and Quartz checker pattern, with quartz features
+- CRYPT: Stonebrick
+- DARKHALL: Stone bricks and dark oak highlights
+- DARKOAK: Solid dark oak walls
+- ENDER: Checkered endstone and obsidian
+- ENIICE: Experimental
+- ENIKO2: Broken Stonebrick walls with dark stained clay checkered floors
+- ENIKO: Stonebrick walls with light stained clay checkered floors
+- ENIQUARTZ: Experimental
+- ETHO: Wood walls with grass floors
+- ETHOTOWER: Stained clay and sandstone
+- HOUSE: Stone walls and wooden highlights
+- ICE: Packed ice walls with quartz stairs
+- JUNGLE: Mixed stonebrick with chiselled. Jungle log secondary pillars
+- MINESHAFT: Smooth stone and ores
+- MOSSY: Cobble/mossy walls with silverfish
+- MUDDY: Broken stonebrick with dirt/soulsand floor
+- NETHER: Netherrack, soul sand, quartz ore, with netherbrick pillars and stairs, a bit of obsidian for pillars
+- NETHER_FORTRESS: Netherbrick fortress style 
+- OAK: Stone brick with oak highlights
+- PYRAMID: Sandstone blocks
+- QUARTZ: Solid quartz
+- RAINBOW: Repeating checkered patterns of colored stained clay, with acacia highlights
+- SANDSTONE: Solid sandstone
+- SANDSTONERED: Red sandstone with red sand mixed in
+- SEWER: Stone brick with a lot of mossy brick
+- SNOW: Stonebrick, spruce log and cobble stairs
+- SPRUCE: Stone brick with spruce highlights
+- TEMPLE: Prismarine and sea lanterns
+- TOWER: Broken cobble/brick walls - used in default rogue tower
