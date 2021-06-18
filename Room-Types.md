@@ -41,8 +41,8 @@
 - **NETHER**: small room with spawners in corners and a chest
     - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
     - default chest type: `COMMON`
-- **NETHERFORT**: Large room with obsidian pillars and a central carpet of Netherwart. Has spawners
-  and 1-4 chest.
+- **NETHERFORT**: Large room with obsidian pillars and a central carpet of crops. Has spawners
+  and 1-4 chest. Crops are determined by the theme's liquid: netherwart will grow if the liquid is lava, and one of beetroots, carrots, potatoes, or wheat will grow with water.
     - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
     - default chest type: `RARE`
 - **NETHER_PORTAL**: large room with a Nether portal
