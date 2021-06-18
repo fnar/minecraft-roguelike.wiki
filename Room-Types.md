@@ -29,9 +29,6 @@
 - **ETHO**: Not yet implemented. Should fail to generate.
 - **FIRE**: Large room with fireplaces in the corners
 - **FIREWORK**: secret room with firework launchers
-- **FORTRESS**: Large room with obsidian pillars and a central carpet of Netherwart. Has spawners and 1-4 chest.
-  - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-  - default chest type: `RARE`
 - **LAB**: medium size room with brewing stand
   - default chest type: `BREWING`
 - **LIBRARY**: room with book shelves, desks, and light
@@ -42,6 +39,9 @@
 - **NETHER**: small room with spawners in corners and a chest
   - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
   - default chest type: `COMMON`
+- **NETHERFORT**: Large room with obsidian pillars and a central carpet of Netherwart. Has spawners and 1-4 chest.
+    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+    - default chest type: `RARE`
 - **NETHER_PORTAL**: large room with a Nether portal
   - default spawner: []
   - default chest type: `COMMON`
