@@ -42,6 +42,9 @@
 - **NETHER**: small room with spawners in corners and a chest
   - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
   - default chest type: `COMMON`
+- **NETHER_PORTAL**: large room with a Nether portal
+  - default spawner: []
+  - default chest type: `COMMON`
 - **OBSIDIAN**: large room with several chests and many spawners
   - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
   - default chest type: `RARE`
