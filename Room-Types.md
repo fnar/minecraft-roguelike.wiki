@@ -1,73 +1,76 @@
 # Room Types
+
 - **ASHLEA**: Not yet implemented. Should fail to generate.
 - **AVIDIA**: dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
 - **BEDROOM**: secret room with bed and starter chest
-  - default chest type: `STARTER`
+    - default chest type: `STARTER`
 - **BLAZE**: room with obsidian encased blaze spawner over lava pit
-  - default spawner: [`BLAZE`, `LAVASLIME`, `PIGZOMBIE`, `WITHERSKELETON`]
-- **BTEAM**: [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ) by [generikb](https://twitter.com/generikb)
+    - default spawner: [`BLAZE`, `LAVASLIME`, `PIGZOMBIE`, `WITHERSKELETON`]
+- **BTEAM**: [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ)
+  by [generikb](https://twitter.com/generikb)
 - **BRICK**: small room with a spawner and chest
-  - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-  - default chest type: `COMMON`
+    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+    - default chest type: `COMMON`
 - **CAKE**: small room with a cake and a chest
-  - default chest type: `FOOD`
+    - default chest type: `FOOD`
 - **CORNER**: tiny room with nothing
 - **CREEPER**: small room with a creeper spawner and trapped chests laced with TNT
-  - default spawner: `CREEPER`
-  - default chest type: `ORE`
+    - default spawner: `CREEPER`
+    - default chest type: `ORE`
 - **CRYPT**: Large room with tombs and many skeleton/zombie spawner
-  - default spawner: [`SKELETON`, `ZOMBIE`]
-  - default chest type: [`ARMOUR`, `WEAPONS`]
+    - default spawner: [`SKELETON`, `ZOMBIE`]
+    - default chest type: [`ARMOUR`, `WEAPONS`]
 - **DARKHALL**: large room with high ceiling
 - **ENCHANT**: Small room with enchanting table
-  - default chest type: `ENCHANTING`
+    - default chest type: `ENCHANTING`
 - **ENDER**: Obsidian room with enderman spawner
-  - default spawner: `ENDERMAN`
-  - default chest type: enderchest, not typical loot
+    - default spawner: `ENDERMAN`
+    - default chest type: enderchest, not typical loot
 - **ENIKO**: spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-  - default chest type: `COMMON`
+    - default chest type: `COMMON`
 - **ETHO**: Not yet implemented. Should fail to generate.
 - **FIRE**: Large room with fireplaces in the corners
 - **FIREWORK**: secret room with firework launchers
 - **LAB**: medium size room with brewing stand
-  - default chest type: `BREWING`
+    - default chest type: `BREWING`
 - **LIBRARY**: room with book shelves, desks, and light
 - **MESS**: medium size room with food chests and "tables"
-  - default chest type: `FOOD`
+    - default chest type: `FOOD`
 - **MUSIC**: Medium size room with juke box and music chest
-  - default chest type: `MUSIC`
+    - default chest type: `MUSIC`
 - **NETHER**: small room with spawners in corners and a chest
-  - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-  - default chest type: `COMMON`
-- **NETHERFORT**: Large room with obsidian pillars and a central carpet of Netherwart. Has spawners and 1-4 chest.
+    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+    - default chest type: `COMMON`
+- **NETHERFORT**: Large room with obsidian pillars and a central carpet of Netherwart. Has spawners
+  and 1-4 chest.
     - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
     - default chest type: `RARE`
 - **NETHER_PORTAL**: large room with a Nether portal
-  - default spawner: []
-  - default chest type: `COMMON`
+    - default spawner: []
+    - default chest type: `COMMON`
 - **OBSIDIAN**: large room with several chests and many spawners
-  - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-  - default chest type: `RARE`
+    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+    - default chest type: `RARE`
 - **OSSUARY**: large room with skulls
 - **PIT**: Small room with pit that goes down to bedrock and sometimes a chest
-  - default chest type: `COMMON`
+    - default chest type: `COMMON`
 - **PRISON**: large room with jail cells occupied by skeletons or zombies
-  - default spawner: [`SKELETON`, `ZOMBIE`]
+    - default spawner: [`SKELETON`, `ZOMBIE`]
 - **PYRAMIDCORNER**: tiny empty room
 - **PYRAMIDSPAWNER**: small room with spawner and chest
-  - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-  - default chest type: `COMMON`
+    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+    - default chest type: `COMMON`
 - **PYRAMIDTOMB**: room with quartz tomb in the middle and zombie spawners
-  - default spawner: `ZOMBIE`
-  - default chest type: `ORE`
+    - default spawner: `ZOMBIE`
+    - default chest type: `ORE`
 - **REWARD**: room with a reward chest in the middle
-  - default chest type: `REWARD`
+    - default chest type: `REWARD`
 - **SLIME**: Sewer drain room with water
 - **SMITH**: Secret room with anvil, smelters and smith chest
-  - default chest type: [`EMPTY`, `SMITH`]
+    - default chest type: [`EMPTY`, `SMITH`]
 - **SPIDER**: small room with spider webs and cave spider spawner and a chest
-  - default spawner: `CAVESPIDER`
-  - default chest type: `COMMON`
+    - default spawner: `CAVESPIDER`
+    - default chest type: `COMMON`
 - **STORAGE**: medium sized room with supply chests
-  - default chest type: [`BLOCKS`, `SUPPLIES`]
+    - default chest type: [`BLOCKS`, `SUPPLIES`]
 - **TREETHO**: Unknown, but appears implemented
