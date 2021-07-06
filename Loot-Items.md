@@ -19,6 +19,10 @@ Loot is the value of the ''data'' field in a [Weighted](Weighted-Entry) Loot obj
 ```json
 {"name": "minecraft:stone", "meta": 0, "min": 4, "max": 16}
 ```
+
+```json
+{"name": "minecraft:Paper", "nbt": "{display:{Name:\"Trading Card\",Lore:[\"Air\",\"Element\",\"Common\",\"#10\"]}}"}
+```
   
 ## Builtin Randomizers
 
@@ -31,4 +35,3 @@ Types:
 - [Novelty](Novelty-Loot-Items)
 - [Potions](Potion-Loot-Items)
 - [Specialty](Specialty-Loot-Items)
-
