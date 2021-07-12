@@ -3,9 +3,9 @@ Novelty items appear to be special loot data items with goofy things. This featu
 ```json
 {"type": "novelty", "name": "etho"}
 ```
-
-- type (string, required) - Specifies this item as a novelty item. This item is only generated as a novelty item if the type has been set as `"novelty"`.
-- name (string, required) - Specifies which novelty item to provide.
+- object
+  - type (string, required) - Specifies this item as a novelty item. This item is only generated as a novelty item if the type has been set as `"novelty"`.
+  - name (string, required) - Specifies which novelty item to provide.
 
 ## Novelty items
 Here is a list of the novelty item names without description:
