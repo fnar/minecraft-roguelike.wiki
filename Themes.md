@@ -55,6 +55,7 @@ The available base themes are
 
 - BLING: Random diamond, gold, emerald, lapis blocks.
 - BRICK: Solid brick walls
+- BUMBO: Clay walls and floors oloured like Bumbo -- green, yellow, red, black, and white 
 - CAVE: Smooth stone and ores with gravel mixed floor
 - CHECKER: Obsidian and Quartz checker pattern, with quartz features
 - CRYPT: Stonebrick
@@ -62,11 +63,13 @@ The available base themes are
 - DARKOAK: Solid dark oak walls
 - ENDER: Checkered endstone and obsidian
 - ENIICE: Experimental
-- ENIKO2: Broken Stonebrick walls with dark stained clay checkered floors
 - ENIKO: Stonebrick walls with light stained clay checkered floors
+- ENIKO2: Broken Stonebrick walls with dark stained clay checkered floors
 - ENIQUARTZ: Experimental
 - ETHO: Wood walls with grass floors
 - ETHOTOWER: Stained clay and sandstone
+- GREY: Andesite and polished andesite, everywhere. You're welcome.
+- HELL: Mixed Nether-themed walls and floors, lava liquid, some magma pillars, and the occasional 'precious' block such as diamond or redstone.
 - HOUSE: Stone walls and wooden highlights
 - ICE: Packed ice walls with quartz stairs
 - JUNGLE: Mixed stonebrick with chiselled. Jungle log secondary pillars
@@ -76,6 +79,7 @@ The available base themes are
 - NETHER: Netherrack, soul sand, quartz ore, with netherbrick pillars and stairs, a bit of obsidian for pillars
 - NETHER_FORTRESS: Netherbrick fortress style 
 - OAK: Stone brick with oak highlights
+- PURPUR: Purpur blocks fam
 - PYRAMID: Sandstone blocks
 - QUARTZ: Solid quartz
 - RAINBOW: Repeating checkered patterns of colored stained clay, with acacia highlights
@@ -84,5 +88,7 @@ The available base themes are
 - SEWER: Stone brick with a lot of mossy brick
 - SNOW: Stonebrick, spruce log and cobble stairs
 - SPRUCE: Stone brick with spruce highlights
+- STONE: Stone brick walls and floors, polished andesite pillars. Pretty plain.
 - TEMPLE: Prismarine and sea lanterns
+- TERRACOTTTA: Walls and floors of a randomly-coloured terracotta block.
 - TOWER: Broken cobble/brick walls - used in default rogue tower
