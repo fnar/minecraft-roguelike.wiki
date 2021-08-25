@@ -19,6 +19,7 @@ spawnChance=1.0
 spawnFrequency=10  
 spawnMinimumDistanceFromVanillaStructures=50  
 upperLimit=100
+vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,Mineshaft,Temple
 
 
 ## Configurations
@@ -88,7 +89,11 @@ upperLimit=100
   - See table below.
 - upperLimit
   - int, default: `100`
-  * Adjust the upper limit on dungeon surface spawning (the tower)
+  - Adjust the upper limit on dungeon surface spawning (the tower)
+- vanillaStructuresToCheckMinimumDistanceFrom
+  - (planned to be introduced in 2.4.1+)
+  - string list, default: `Stronghold,Mansion,Monument,Village,Mineshaft,Temple`
+  - Controls which vanilla structures are checked when a potential dungeon is checking its minimum distance.
 
 
 ## Spawn Frequency Table
