@@ -15,7 +15,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   - **weight**: `Integer` - for `random` (default `1`)
   - **spawnerId** (optional): `String` - Name of a matching SpawnerSetting
     - See [Spawners](Spawner-Settings)
-    - Defaults mobs are set by [room type](Room-Types) if no spawnerId is provided
+    - Defaults mobs are set by [room type](Room-Types) if no spawnerId is provided or is invalidly specified
   - **chestType** (optional): `String` - Name for the types of treasure chests that should be used when generating chests in this room (see [Chest Types](Chest-Types) for options). 
     - (optional) If this field is left off, the default chests for that room generate instead (see [Room Types](Room-Types)).
 
@@ -26,7 +26,7 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
   "frequency": "single",
   "type": "BRICK",
   "count": 1,
-  "spawnerId": "BLAZE",
+  "spawnerId": "spawners:blaze", // assumes a setting defined named "spawners:blaze" with spawners specified
   "chestType": "COMMON"
 },
 ```
@@ -54,8 +54,8 @@ Rooms are spawned at corridor intersections, but also as secret rooms off of cor
 
     {"level": [1, 2, 3], "frequency ": "random", "type": "PRISON", "weight": 10},
     {"level": [2, 3, 4], "frequency ": "random", "type": "OBSIDIAN", "weight": 10},
-    {"level": [0, 1, 2, 3, 4], "frequency ": "single", "type": "BRICK", "spawnerId": "BLAZE", "count": 1},
-    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "BRICK", "spawnerId": "ENDERMAN", "weight": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "single", "type": "BRICK", "spawnerId": "spawners:blaze", "count": 1},
+    {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "BRICK", "spawnerId": "spawners:enderman", "weight": 1},
     {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "NETHER", "weight": 15},
     {"level": [0, 1, 2, 3, 4], "frequency ": "random", "type": "FORTRESS", "weight": 5},
 
