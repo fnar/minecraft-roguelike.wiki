@@ -36,5 +36,8 @@ A quartz pyramid
 ```
 
 ## Images
-### Bunker
+### BUNKER
 ![image](https://user-images.githubusercontent.com/12934761/154430768-788af8af-bab8-450c-ab20-91be7638c4bc.png)
+
+### VILLAGER_HOUSE
+![image](https://user-images.githubusercontent.com/12934761/154432185-1fb23c10-4e9e-44d7-a154-1e2816a67c1c.png)
