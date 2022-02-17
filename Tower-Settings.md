@@ -10,7 +10,6 @@ Tower refers to the above-ground area of the dungeon, including the stairway (or
 
 - "BUMBO" - Really? You don't know [Bumbo](https://hermitcraft.fandom.com/wiki/Se%C3%B1or_Bumbo_Cactoni)? Go watch [Mumbo Jumbo](https://youtu.be/a2jBqYXBles?t=240)!!
 - "BUNKER" - A modern looking military bunker (unused)
-![image](https://user-images.githubusercontent.com/12934761/154430768-788af8af-bab8-450c-ab20-91be7638c4bc.png)
 - "ENIKO" - The tall slender towers found in mountains, designed by [Enichan](https://github.com/Enichan)
 - "ETHO" - Death Games hub from MindCrack(TM) Season 4(?) designed by Ethoslab
 - "HOLE" - A totally missing tower with a hole rather than stairs (unused)
@@ -35,3 +34,7 @@ A quartz pyramid
 	}
 }
 ```
+
+## Images
+### Bunker
+![image](https://user-images.githubusercontent.com/12934761/154430768-788af8af-bab8-450c-ab20-91be7638c4bc.png)
