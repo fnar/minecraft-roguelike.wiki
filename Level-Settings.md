@@ -13,7 +13,7 @@ All fields are optional
   * Object
     * "type" String - Dungeon
     * "num": int - max number of occurrences
-* "theme" : Object - [Theme](https://github.com/Greymerk/minecraft-roguelike/wiki/Theme-and-Blocks)
+* "theme" : Object - [Theme](https://github.com/fnar/minecraft-roguelike/wiki/Theme-and-Blocks)
 * "segments": Object
   * "segments":
     * Array
@@ -21,7 +21,7 @@ All fields are optional
         * "type": String - Segment
         * "weight": int - weight for randomization
   * "arch" : String - A segment type used for regular arch ways
-* "spawners" : Object [SpawnerSettings](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
+* "spawners" : Object [SpawnerSettings](https://github.com/fnar/minecraft-roguelike/wiki/Spawner-Settings)
 * "generator" : String (Generator)
 
 ## Type Lists

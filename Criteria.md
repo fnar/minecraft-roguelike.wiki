@@ -10,6 +10,6 @@ All fields are optional. Adding no fields will permit the dungeon to spawn anywh
   * "biomeTypes": Array of String 
     * List of Forge Biome Dictionary Names where this dungeon can spawn. Blanks means this dungeon can spawn in any biome type.
   * "dimensions": Array of Integers
-    * Integers (numbers) representing dimension ids where this dungeon can spawn. Blank means this dungeon can spawn in any dimension. Please note that this is overridden by the [configuration](https://github.com/srwaggon/minecraft-roguelike/wiki/Config-File) options `dimensionWL` and `dimensionBL`
+    * Integers (numbers) representing dimension ids where this dungeon can spawn. Blank means this dungeon can spawn in any dimension. Please note that this is overridden by the [configuration](https://github.com/fnar/minecraft-roguelike/wiki/Config-File) options `dimensionWL` and `dimensionBL`
   * "weight": int
     * If multiple criteria are met, weight will determine the odds of each settings file being picked for generation at the time that a dungeon is spawned.

@@ -7,9 +7,9 @@ Roguelike Dungeons - Fnar Edition
 https://www.curseforge.com/minecraft/mc-mods/roguelike-dungeons-fnar-edition
 
 ## Rooms
-* ❗ [Rooms](Rooms) property `type` has been renamed to `frequency` - [v2.0.0](https://github.com/srwaggon/minecraft-roguelike/releases/tag/v2.0.0)
-* ❗ [Rooms](Rooms) property `name` has been renamed to `type` - [v2.0.0](https://github.com/srwaggon/minecraft-roguelike/releases/tag/v2.0.0)
-* ✨ [Rooms](Rooms) have a new optional property, `spawnerId` - [v2.0.0](https://github.com/srwaggon/minecraft-roguelike/releases/tag/v2.0.0)
+* ❗ [Rooms](Rooms) property `type` has been renamed to `frequency` - [v2.0.0](https://github.com/fnar/minecraft-roguelike/releases/tag/v2.0.0)
+* ❗ [Rooms](Rooms) property `name` has been renamed to `type` - [v2.0.0](https://github.com/fnar/minecraft-roguelike/releases/tag/v2.0.0)
+* ✨ [Rooms](Rooms) have a new optional property, `spawnerId` - [v2.0.0](https://github.com/fnar/minecraft-roguelike/releases/tag/v2.0.0)
 
 ## Spawners
-* ❗ [Spawners](Spawners) property `type` has been removed - [v2.0.0](https://github.com/srwaggon/minecraft-roguelike/releases/tag/v2.0.0)
+* ❗ [Spawners](Spawners) property `type` has been removed - [v2.0.0](https://github.com/fnar/minecraft-roguelike/releases/tag/v2.0.0)

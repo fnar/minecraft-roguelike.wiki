@@ -8,7 +8,7 @@ https://help.github.com/articles/set-up-git
 
 So far i've been using the git shell over https. so I type:
 
-`git clone https://github.com/greymerk/minecraft-roguelike`
+`git clone https://github.com/fnar/minecraft-roguelike`
 
 You'll wind up with a directory called "minecraft-roguelike" in your current working directory at this point.
 

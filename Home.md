@@ -2,7 +2,7 @@
 
 Here you can learn how to customize dungeons appearances, location, and loot via [Dungeon Settings](Dungeon-Settings).
 
-# [Frequently Asked Questions](https://github.com/srwaggon/minecraft-roguelike/wiki/Frequently-Asked-Questions)
+# [Frequently Asked Questions](https://github.com/fnar/minecraft-roguelike/wiki/Frequently-Asked-Questions)
  
 # External resources
 * http://json.org/ Json Reference
