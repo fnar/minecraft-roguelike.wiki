@@ -69,6 +69,12 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 - lowerLimit
   - int, default: `60`
   - Adjust the lower limit on dungeon surface spawning (the tower)
+- overrideMobEquipmentEnchantmentLevels
+  - Introduced in 2.4.2 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
+  - Optional List of integers in the range -1:MAX_INT
+  - Default value of "-1,-1,-1,-1,-1"
+  - Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
+  - E.g., with the value "-1,10,15,20,30", the first level (index 0) would use the mod's internal leveling for enchanting gear, then would enchant dungeon level 2 at enchantment level 10, then dungeon level 3 at enchantment level 15, etc.
 - preciousBlocks
   - boolean, default: `true`
   - If set to false, precious blocks like diamond/gold/lapis blocks will be omitted from dungeon generation. (unless included by a theme)
