@@ -62,47 +62,88 @@ Not yet implemented. Should fail to generate.
 
 ### FIRE
 Large room with fireplaces in the corners
-- **FIREWORK**: secret room with firework launchers
-- **LAB**: medium size room with brewing stand
-    - default chest type: `BREWING`
-- **LIBRARY**: room with book shelves, desks, and light
-- **MESS**: medium size room with food chests and "tables"
-    - default chest type: `FOOD`
-- **MUSIC**: Medium size room with juke box and music chest
-    - default chest type: `MUSIC`
-- **NETHER**: small room with spawners in corners and a chest
-    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-    - default chest type: `COMMON`
-- **NETHERFORT**: Large room with obsidian pillars and a central carpet of crops. Has spawners
-  and 1-4 chest. Crops are determined by the theme's liquid: netherwart will grow if the liquid is lava, and one of beetroots, carrots, potatoes, or wheat will grow with water.
-    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-    - default chest type: `RARE`
-- **NETHER_PORTAL**: large room with a Nether portal
-    - default spawner: []
-    - default chest type: `COMMON`
-- **OBSIDIAN**: large room with several chests and many spawners
-    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-    - default chest type: `RARE`
-- **OSSUARY**: large room with skulls
-- **PIT**: Small room with pit that goes down to bedrock and sometimes a chest
-    - default chest type: `COMMON`
-- **PRISON**: large room with jail cells occupied by skeletons or zombies
-    - default spawner: [`SKELETON`, `ZOMBIE`]
-- **PYRAMIDCORNER**: tiny empty room
-- **PYRAMIDSPAWNER**: small room with spawner and chest
-    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-    - default chest type: `COMMON`
-- **PYRAMIDTOMB**: room with quartz tomb in the middle and zombie spawners
-    - default spawner: `ZOMBIE`
-    - default chest type: `ORE`
-- **REWARD**: room with a reward chest in the middle
-    - default chest type: `REWARD`
-- **SLIME**: Sewer drain room with water
-- **SMITH**: Secret room with anvil, smelters and smith chest
-    - default chest type: [`EMPTY`, `SMITH`]
-- **SPIDER**: small room with spider webs and cave spider spawner and a chest
-    - default spawner: `CAVESPIDER`
-    - default chest type: `COMMON`
-- **STORAGE**: medium sized room with supply chests
-    - default chest type: [`BLOCKS`, `SUPPLIES`]
-- **TREETHO**: Unknown, but appears implemented
+
+### FIREWORK
+secret room with firework launchers
+
+### LAB
+medium size room with brewing stand
+- default chest type: `BREWING`
+
+### LIBRARY
+room with book shelves, desks, and light
+
+### MESS
+medium size room with food chests and "tables"
+- default chest type: `FOOD`
+
+### MUSIC
+Medium size room with juke box and music chest
+- default chest type: `MUSIC`
+
+### NETHER
+small room with spawners in corners and a chest
+- default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+- default chest type: `COMMON`
+
+### NETHERFORT
+Large room with obsidian pillars and a central carpet of crops. Has spawners and 1-4 chest. Crops are determined by the theme's liquid: netherwart will grow if the liquid is lava, and one of beetroots, carrots, potatoes, or wheat will grow with water.
+- default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+- default chest type: `RARE`
+
+### NETHER_PORTAL
+large room with a Nether portal
+- default spawner: []
+- default chest type: `COMMON`
+
+### OBSIDIAN
+large room with several chests and many spawners
+- default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+- default chest type: `RARE`
+
+### OSSUARY
+large room with skulls
+
+### PIT
+Small room with pit that goes down to bedrock and sometimes a chest
+- default chest type: `COMMON`
+
+### PRISON
+large room with jail cells occupied by skeletons or zombies
+- default spawner: [`SKELETON`, `ZOMBIE`]
+
+### PYRAMIDCORNER
+tiny empty room
+
+### PYRAMIDSPAWNER
+small room with spawner and chest
+- default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+- default chest type: `COMMON`
+
+### PYRAMIDTOMB
+room with quartz tomb in the middle and zombie spawners
+- default spawner: `ZOMBIE`
+- default chest type: `ORE`
+
+### REWARD
+room with a reward chest in the middle
+- default chest type: `REWARD`
+
+### SLIME
+Sewer drain room with water
+
+### SMITH
+Secret room with anvil, smelters and smith chest
+- default chest type: [`EMPTY`, `SMITH`]
+
+### SPIDER
+small room with spider webs and cave spider spawner and a chest
+- default spawner: `CAVESPIDER`
+- default chest type: `COMMON`
+
+### STORAGE
+medium sized room with supply chests
+- default chest type: [`BLOCKS`, `SUPPLIES`]
+
+### TREETHO
+Unknown, but appears implemented
