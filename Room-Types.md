@@ -1,35 +1,67 @@
 # Room Types
 
-- **ASHLEA**: Not yet implemented. Should fail to generate.
-- **AVIDIA**: dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
-- **BEDROOM**: secret room with bed and starter chest
-    - default chest type: `STARTER`
-- **BLAZE**: room with obsidian encased blaze spawner over lava pit
-    - default spawner: [`BLAZE`, `LAVASLIME`, `PIGZOMBIE`, `WITHERSKELETON`]
-- **BTEAM**: [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ)
+### ASHLEA
+Not yet implemented. Should fail to generate.
+
+### AVIDIA
+dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
+
+### BEDROOM
+- Secret room with bed and starter chest
+- default chest type: `STARTER`
+
+### BLAZE
+room with obsidian encased blaze spawner over lava pit
+- default spawner: [`BLAZE`, `LAVASLIME`, `PIGZOMBIE`, `WITHERSKELETON`]
+
+### BTEAM
+Replica of the [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ)
   by [generikb](https://twitter.com/generikb)
-- **BRICK**: small room with a spawner and chest
-    - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-    - default chest type: `COMMON`
-- **CAKE**: small room with a cake and a chest
-    - default chest type: `FOOD`
-- **CORNER**: tiny room with nothing
-- **CREEPER**: small room with a creeper spawner and trapped chests laced with TNT
-    - default spawner: `CREEPER`
-    - default chest type: `ORE`
-- **CRYPT**: Large room with tombs and many skeleton/zombie spawner
-    - default spawner: [`SKELETON`, `ZOMBIE`]
-    - default chest type: [`ARMOUR`, `WEAPONS`]
-- **DARKHALL**: large room with high ceiling
-- **ENCHANT**: Small room with enchanting table
-    - default chest type: `ENCHANTING`
-- **ENDER**: Obsidian room with enderman spawner
-    - default spawner: `ENDERMAN`
-    - default chest type: enderchest, not typical loot
-- **ENIKO**: spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
-    - default chest type: `COMMON`
-- **ETHO**: Not yet implemented. Should fail to generate.
-- **FIRE**: Large room with fireplaces in the corners
+
+### BRICK
+small room with a spawner and chest
+- default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+- default chest type: `COMMON`
+
+### CAKE
+small room with a cake and a chest
+- default chest type: `FOOD`
+
+### CORNER
+Tiny room with nothing, acting as a junction to add curves to the dungeon.
+
+### CREEPER
+Small room with a creeper spawner and trapped chests laced with TNT
+- default spawner: `CREEPER`
+- default chest type: `ORE`
+
+### CRYPT
+Large room with tombs and many skeleton/zombie spawner
+- default spawner: [`SKELETON`, `ZOMBIE`]
+- default chest type: [`ARMOUR`, `WEAPONS`]
+
+### DARKHALL
+Large room with high ceiling
+
+### ENCHANT
+Small room with enchanting table
+- default chest type: `ENCHANTING`
+
+### ENDER
+Obsidian room with enderman spawner
+- default spawner: `ENDERMAN`
+- default chest type: enderchest, not typical loot
+
+### ENIKO
+- spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
+- default chest type: `COMMON`
+- Similar to Storage room but with 1 chest and a spawner in the center
+
+### ETHO
+Not yet implemented. Should fail to generate.
+
+### FIRE
+Large room with fireplaces in the corners
 - **FIREWORK**: secret room with firework launchers
 - **LAB**: medium size room with brewing stand
     - default chest type: `BREWING`
