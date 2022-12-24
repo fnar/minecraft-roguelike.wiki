@@ -88,6 +88,7 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 - Default value of `-1.0,-1.0,-1.0,-1.0,-1.0`
 - Controls the probability that spawned mobs gear will be enchanted. Each subsequent value represents the enchant chance for the corresponding dungeon layer level, in order of descent.
 - Negative values are ignored and rely on the mod's default roll for enchanted gear.
+- Rolls for special gear are not affected by this configuration (5%)
 
 ### overrideMobEquipmentEnchantmentLevels
   - Introduced in 2.4.2 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
