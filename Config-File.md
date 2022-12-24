@@ -1,6 +1,6 @@
 The roguelike.cfg file is auto-generated the first time a chunk is loaded. it contains the following fields.
 
-## Default _roguelike.cfg_ file
+# Default _roguelike.cfg_ file
 >breakIfRequiredModIsMissing=true  
 dimensionBL=  
 dimensionWL=0  
@@ -22,11 +22,49 @@ upperLimit=100
 vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,Mineshaft,Temple
 
 
-## Configurations
+# Configurations
 
+## v2.4.4
+
+### mobs.items.enchantments.chance
+- Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
+- Optional List of doubles in the range [-1.0,1.0]
+- Default value of `-1.0,-1.0,-1.0,-1.0,-1.0`
+- Controls the probability that spawned mobs gear will be enchanted. Each subsequent value represents the enchant chance for the corresponding dungeon layer level, in order of descent.
+- Negative values are ignored and rely on the mod's default roll for enchanted gear.
+- Rolls for special gear are not affected by this configuration (5%)
+
+### mobs.items.enchantments.levels
+- Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
+- Optional list of integers in the range [-1:MAX_INT)
+- Default value of `-1,-1,-1,-1,-1`
+- Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
+- E.g., with the value "-1,10,15,20,30", the first level (index 0) would use the mod's internal leveling for enchanting gear, then would enchant dungeon level 2 at enchantment level 10, then dungeon level 3 at enchantment level 15, etc.
+
+## v2.4.2
+
+### overrideMobEquipmentEnchantmentLevels
+- Introduced in v2.4.2 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
+- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2), replaced by mobs.items.enchantments.levels
+- Optional list of integers in the range [-1:MAX_INT)
+- Default value of `-1,-1,-1,-1,-1`
+- Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
+- E.g., with the value "-1,10,15,20,30", the first level (index 0) would use the mod's internal leveling for enchanting gear, then would enchant dungeon level 2 at enchantment level 10, then dungeon level 3 at enchantment level 15, etc.
+
+## v2.4.1
+
+### vanillaStructuresToCheckMinimumDistanceFrom
+- Introduced in 2.4.1 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.1)
+- Optional string (comma separated list of Minecraft structures)
+- Default value of `Stronghold,Mansion,Monument,Village,Mineshaft,Temple`
+- Controls which vanilla structures are checked when a potential dungeon is checking its minimum distance.
+
+## Added by Fnar
 ### breakIfRequiredModIsMissing
   - boolean, default: `true`
   - This configuration handles when a mod declared as 'required' in a DungeonSetting is missing. When this setting is enabled, an error is reported when settings are reloaded. When disabled, settings that are missing their requirements are ignored.
+
+## Legacy
 
 ### dimensionBL
   - int, default: _blank_
@@ -82,21 +120,6 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
   - int, default: `60`
   - Adjust the lower limit on dungeon surface spawning (the tower)
 
-### mobs.items.enchanted.chance
-- Introduced in 2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
-- Optional List of doubles in the range [-1.0,1.0]
-- Default value of `-1.0,-1.0,-1.0,-1.0,-1.0`
-- Controls the probability that spawned mobs gear will be enchanted. Each subsequent value represents the enchant chance for the corresponding dungeon layer level, in order of descent.
-- Negative values are ignored and rely on the mod's default roll for enchanted gear.
-- Rolls for special gear are not affected by this configuration (5%)
-
-### overrideMobEquipmentEnchantmentLevels
-  - Introduced in 2.4.2 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
-  - Optional List of integers in the range [-1:MAX_INT)
-  - Default value of `-1,-1,-1,-1,-1`
-  - Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
-  - E.g., with the value "-1,10,15,20,30", the first level (index 0) would use the mod's internal leveling for enchanting gear, then would enchant dungeon level 2 at enchantment level 10, then dungeon level 3 at enchantment level 15, etc.
-
 ### preciousBlocks
   - boolean, default: `true`
   - If set to false, precious blocks like diamond/gold/lapis blocks will be omitted from dungeon generation. (unless included by a theme)
@@ -124,13 +147,7 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
   - int, default: `100`
   - Adjust the upper limit on dungeon surface spawning (the tower)
 
-### vanillaStructuresToCheckMinimumDistanceFrom
-  - (planned to be introduced in 2.4.1+)
-  - string list, default: `Stronghold,Mansion,Monument,Village,Mineshaft,Temple`
-  - Controls which vanilla structures are checked when a potential dungeon is checking its minimum distance.
-
-
-## Spawn Frequency Table
+# Spawn Frequency Table
 
 This number is higher than it would be in the actual game as dungeons can fail to generate due to biome constraints or proximity to other structures.
 
