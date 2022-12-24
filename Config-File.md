@@ -26,6 +26,12 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 
 ## v2.4.4
 
+### mobs.items.dropChance
+- Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
+- Float in the range of [0.0,1.0]
+- Default value of  `0.085`
+- A scale of the probability of mob drops. if set to 0 will require looting enchant to get drops.
+
 ### mobs.items.enchantments.chance
 - Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
 - Optional List of doubles in the range [-1.0,1.0]
@@ -113,8 +119,9 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
   - Somehow used in level layout generation, but not obvious how.
 
 ### looting
-  - float, default: `0.085`
-  - A scale of the probability of mob drops. if set to 0 will require looting enchant to get drops.
+- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2), replaced by [mobs.items.dropChance](/wiki/Config-File/_edit#mobsitemsdropchance)
+- float, default: `0.085`
+- A scale of the probability of mob drops. if set to 0 will require looting enchant to get drops.
 
 ### lowerLimit
   - int, default: `60`
