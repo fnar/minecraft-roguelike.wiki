@@ -49,9 +49,9 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 
 ## v2.4.2
 
-### overrideMobEquipmentEnchantmentLevels
+### ~~overrideMobEquipmentEnchantmentLevels~~
 - Introduced in v2.4.2 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
-- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2), replaced by mobs.items.enchantments.levels
+- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2), replaced by [mobs.items.enchantments.levels](https://github.com/fnar/minecraft-roguelike/wiki/Config-File#mobsitemsenchantmentslevels)
 - Optional list of integers in the range [-1:MAX_INT)
 - Default value of `-1,-1,-1,-1,-1`
 - Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
@@ -118,8 +118,8 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
   - how far apart the rooms should be
   - Somehow used in level layout generation, but not obvious how.
 
-### looting
-- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2), replaced by [mobs.items.dropChance](/wiki/Config-File/_edit#mobsitemsdropchance)
+### ~~looting~~
+- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2), replaced by [mobs.items.dropChance](https://github.com/fnar/minecraft-roguelike/wiki/Config-File#mobsitemsdropchance)
 - float, default: `0.085`
 - A scale of the probability of mob drops. if set to 0 will require looting enchant to get drops.
 
