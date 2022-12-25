@@ -26,6 +26,12 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 
 ## v2.4.4
 
+### dungeon.generation.threshold.chance
+- Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
+- List of doubles in the range [0.0,1.0]
+- Default value of `0.10,0.10,0.10,0.10,0.10`
+- Controls the chance that an impediment (door, secret wall, bars) will be generated for rooms at entrances
+
 ### mobs.items.dropChance
 - Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
 - Float in the range of [0.0,1.0]
@@ -38,7 +44,6 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 - Default value of `-1.0,-1.0,-1.0,-1.0,-1.0`
 - Controls the probability that spawned mobs gear will be enchanted. Each subsequent value represents the enchant chance for the corresponding dungeon layer level, in order of descent.
 - Negative values are ignored and rely on the mod's default roll for enchanted gear.
-- Rolls for special gear are not affected by this configuration (5%)
 
 ### mobs.items.enchantments.levels
 - Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
