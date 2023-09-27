@@ -1,30 +1,30 @@
+# Dungeons commands
 The in-game commands are mainly intended for debugging and testing.
 
-## Dungeons commands
+## `roguelike biome`
+Shows current biome and forge biome dictionary types. useful for debugging
 
-- `roguelike biome`
-    - shows current biome and forge biome dictionary types. useful for debugging
-- `roguelike config reload`
-    - reload the [Config File](https://github.com/fnar/minecraft-roguelike/wiki/Config-File) at
-      runtime
-- `roguelike dungeon X Z`
-    - where X and Z are the X/Z parts of the coordinates where you want to spawn the dungeon
-- `roguelike dungeon here`
-    - spawn a dungeon at the location of the caller
-- `roguelike dungeon nearby`
-    - spawn a dungeon somewhere near the caller
-- `roguelike dungeon [here | nearby | X Z] setting`
-    - where setting is a name defined in
-      a [Dungeon Setting](https://github.com/fnar/minecraft-roguelike/wiki/Dungeon-Settings)
-    - may be listed with the `roguelike settings list` command
-- `roguelike settings reload`
-    - reload the settings resolver, which includes both builtin and custom settings
-    - in case of an error, reload will fail with a report of the failure reason. It is intended that
-      eventually every possible failure will have an associated error message.
-- `roguelike settings list [namespace]`
-    - lists all available settings
-    - The `namespace` parameter is optional. If supplied, only settings within the supplied namespace are listed. 
-- `roguelike tower`
-    - lists all available tower types
-- `roguelike tower type`
-    - spawn a tower of the specified type at the location of the caller
+## `roguelike config reload`
+Reloads the [Config File](https://github.com/fnar/minecraft-roguelike/wiki/Config-File). This is useful in case you edit the config files and want to see the change reflected without restarting the instance of Minecraft where the Roguelike Dungeons mod is running (server or client).
+
+## `roguelike dungeon [here | nearby | X Z] [setting]`
+Spawns a dungeon.
+If a location is provided, the dungeon spawns at that location. If X and Z are provided, they are the X/Z parts of the coordinates where you want to spawn the dungeon. If provided, "here" or "nearby" spawn the dungeon at the location of the person sending the command.
+If a setting name is provided (e.g. "builtin:forest" or "builtinForest") then that specific dungeon is spawned if possible (See [Dungeon Setting](https://github.com/fnar/minecraft-roguelike/wiki/Dungeon-Settings)).
+
+## `roguelike give <novelty item name>`
+Gives a novelty item to the command user
+    
+## `roguelike settings reload`
+reload the settings resolver, which includes both builtin and custom settings
+in case of an error, reload will fail with a report of the failure reason. It is intended that eventually every possible failure will have an associated error message.
+
+## `roguelike settings list [namespace]`
+lists all available settings
+The `namespace` parameter is optional. If supplied, only settings within the supplied namespace are listed. 
+
+## `roguelike tower`
+lists all available tower types
+
+## `roguelike tower type`
+spawn a tower of the specified type at the location of the caller
