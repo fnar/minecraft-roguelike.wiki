@@ -4,6 +4,9 @@ The in-game commands are mainly intended for debugging and testing.
 ## `roguelike biome`
 Shows current biome and forge biome dictionary types. useful for debugging
 
+## `roguelike citadel`
+Generates a city ?? Shows a bunch of random towers. I'm not completely sure what the purpose of this is.
+
 ## `roguelike config`
 Reloads the [Config File](https://github.com/fnar/minecraft-roguelike/wiki/Config-File). This is useful in case you edit the config files and want to see the change reflected without restarting the instance of Minecraft where the Roguelike Dungeons mod is running (server or client).
 
