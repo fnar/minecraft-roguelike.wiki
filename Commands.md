@@ -4,7 +4,7 @@ The in-game commands are mainly intended for debugging and testing.
 ## `roguelike biome`
 Shows current biome and forge biome dictionary types. useful for debugging
 
-## `roguelike config reload`
+## `roguelike config`
 Reloads the [Config File](https://github.com/fnar/minecraft-roguelike/wiki/Config-File). This is useful in case you edit the config files and want to see the change reflected without restarting the instance of Minecraft where the Roguelike Dungeons mod is running (server or client).
 
 ## `roguelike dungeon [here | nearby | X Z] [setting]`
