@@ -29,5 +29,5 @@ The `namespace` parameter is optional. If supplied, only settings within the sup
 ## `roguelike tower`
 lists all available tower types
 
-## `roguelike tower type`
+## `roguelike tower <tower type>`
 spawn a tower of the specified type at the location of the caller
