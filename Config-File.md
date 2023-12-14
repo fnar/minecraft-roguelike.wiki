@@ -39,14 +39,14 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 - Controls the probability that spawned mobs gear will be enchanted. Each subsequent value represents the enchant chance for the corresponding dungeon layer level, in order of descent. Negative values indicate that this feature is disabled for that level, leaving the chance for mobs' gear to be enchanted up to the mod's discretion (e.g. 5% + a factor based on dungeon level). This exists mainly to support RLCraft so that @Shivaxi can tightly control the probability of enchanted gear per mob.
 - Negative values are ignored and rely on the mod's default roll for enchanted gear.
 
-## v2.4.2
-
 ### mobEnchantedLevels
 - Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
 - Optional list of integers in the range [-1:MAX_INT)
 - Default value of `-1,-1,-1,-1,-1`
 - Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
 - E.g., with the value "-1,10,15,20,30", the first level (index 0) would use the mod's internal leveling for enchanting gear, then would enchant dungeon level 2 at enchantment level 10, then dungeon level 3 at enchantment level 15, etc.
+
+## v2.4.2
 
 ### ~~overrideMobEquipmentEnchantmentLevels~~
 - Introduced in v2.4.2 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
