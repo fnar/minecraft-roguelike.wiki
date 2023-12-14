@@ -2,21 +2,26 @@
 
 ### ASHLEA
 Not yet implemented. Should fail to generate.
+- Added in Greymerk's Roguelike Dungeons
 
 ### AVIDIA
-dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
+Dojo by [AvidiaZEN](https://twitter.com/AvidyaZEN)
+- Added in Greymerk's Roguelike Dungeons
 
 ### BEDROOM
-- Secret room with bed and starter chest
+Secret room with bed and starter chest
+- Added in Greymerk's Roguelike Dungeons
 - default chest type: `STARTER`
 
 ### BLAZE
-room with obsidian encased blaze spawner over lava pit
+Room with obsidian encased blaze spawner over lava pit
+- Added in Greymerk's Roguelike Dungeons
 - default spawner: [`BLAZE`, `LAVASLIME`, `PIGZOMBIE`, `WITHERSKELETON`]
 
 ### BTEAM
-Replica of the [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ)
-  by [generikb](https://twitter.com/generikb)
+Replica of the [bteam hideout](https://www.youtube.com/watch?v=Duz7WsdthSQ) by [generikb](https://twitter.com/generikb)
+- Added in Greymerk's Roguelike Dungeons
+- Works best with room type of "secret"
 
 ### BRICK
 Small room with a spawner and chest
