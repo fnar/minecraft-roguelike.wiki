@@ -66,6 +66,11 @@ Large room with fireplaces in the corners
 ### FIREWORK
 secret room with firework launchers
 
+### FOUNTAIN
+- Added in 2.4.4
+![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/d533e1ca-ee40-4652-b232-82bf7537a3e9)
+
+
 ### LAB
 medium size room with brewing stand
 - default chest type: `BREWING`
@@ -131,6 +136,8 @@ room with a reward chest in the middle
 
 ### SLIME
 Sewer drain room with water
+
+### SMALL_LIQUID_PIT
 
 ### SMITH
 Secret room with anvil, smelters and smith chest
