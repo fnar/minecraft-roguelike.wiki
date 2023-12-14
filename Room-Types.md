@@ -68,6 +68,8 @@ secret room with firework launchers
 
 ### FOUNTAIN
 - Added in 2.4.4
+- Contains a fountain of liquid (water, lava, or liquid based on theme)
+
 ![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/d533e1ca-ee40-4652-b232-82bf7537a3e9)
 
 
@@ -138,6 +140,13 @@ room with a reward chest in the middle
 Sewer drain room with water
 
 ### SMALL_LIQUID_PIT
+- Added in 2.4.4
+- Room of varying size
+- Contains pit of liquid of varying depth (water, lava, or liquid based on theme)
+- Contains pillars in corners and sometimes in the center
+
+![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/697200eb-786b-40f7-b78e-749ede6c39ec)
+
 
 ### SMITH
 Secret room with anvil, smelters and smith chest
