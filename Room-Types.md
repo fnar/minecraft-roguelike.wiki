@@ -67,8 +67,8 @@ Large room with fireplaces in the corners
 secret room with firework launchers
 
 ### FOUNTAIN
+Small room containing a fountain of liquid (water, lava, or liquid based on theme)
 - Added in 2.4.4
-- Contains a fountain of liquid (water, lava, or liquid based on theme)
 
 ![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/d533e1ca-ee40-4652-b232-82bf7537a3e9)
 
@@ -87,6 +87,8 @@ medium size room with food chests and "tables"
 ### MUSIC
 Medium size room with juke box and music chest
 - default chest type: `MUSIC`
+
+![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/76e386cc-d4a6-45b8-8792-7e3355a54a2f)
 
 ### NETHER
 small room with spawners in corners and a chest
@@ -115,15 +117,17 @@ large room with skulls
 Small room with pit that goes down to bedrock and sometimes a chest
 - default chest type: `COMMON`
 
+![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/987ff195-683b-438c-98f7-ef2ce7c5bd79)
+
 ### PRISON
 large room with jail cells occupied by skeletons or zombies
 - default spawner: [`SKELETON`, `ZOMBIE`]
 
 ### PYRAMIDCORNER
-tiny empty room
+Tiny empty room. Like `CORNER`, but _pyramid_
 
 ### PYRAMIDSPAWNER
-small room with spawner and chest
+Small room with spawner and chest
 - default spawner: [`SKELETON`, `SPIDER`, `ZOMBIE`]
 - default chest type: `COMMON`
 
@@ -133,13 +137,21 @@ room with quartz tomb in the middle and zombie spawners
 - default chest type: `ORE`
 
 ### REWARD
-room with a reward chest in the middle
+Room with a reward chest in the middle, usually a great way to provide a 
+- Added in Greymerk's Roguelike Dungeons
+- Contains 1 chest
 - default chest type: `REWARD`
+
+![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/d0e91aa0-98a7-43d1-9248-37be3ca226cb)
+
 
 ### SLIME
 Sewer drain room with water
 
+![image](https://github.com/fnar/minecraft-roguelike/assets/12934761/fd5b8927-1702-4f32-a295-01e024c88a57)
+
 ### SMALL_LIQUID_PIT
+Varying sized room with a small optional obstacle of liquid
 - Added in 2.4.4
 - Room of varying size
 - Contains pit of liquid of varying depth (water, lava, or liquid based on theme)
