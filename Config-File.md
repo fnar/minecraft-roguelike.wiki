@@ -40,11 +40,18 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 - Negative values are ignored and rely on the mod's default roll for enchanted gear.
 
 ### mobEnchantedLevels
-- Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
+- Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
 - Optional list of integers in the range [-1:MAX_INT)
 - Default value of `-1,-1,-1,-1,-1`
 - Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
 - E.g., with the value "-1,10,15,20,30", the first level (index 0) would use the mod's internal leveling for enchanting gear, then would enchant dungeon level 2 at enchantment level 10, then dungeon level 3 at enchantment level 15, etc.
+
+### tiefighters
+- Introduced in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4)
+- Boolean
+- Default value of false
+- Controls whether mobs spawned by Roguelike Dungeons while `rogueSpawners` is true might spawn with shields in their mainhand (and look like tie fighters).
+- RLCraft easter egg
 
 ## v2.4.2
 
