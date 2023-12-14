@@ -50,7 +50,7 @@ vanillaStructuresToCheckMinimumDistanceFrom=Stronghold,Mansion,Monument,Village,
 
 ### ~~overrideMobEquipmentEnchantmentLevels~~
 - Introduced in v2.4.2 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.2)
-- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4), replaced by [mobEnchantedLevels](https://github.com/fnar/minecraft-roguelike/wiki/Config-File#mobsitemsenchantmentslevels)
+- Deprecated in v2.4.4 (https://github.com/fnar/minecraft-roguelike/releases/tag/v2.4.4), replaced by [mobEnchantedLevels](https://github.com/fnar/minecraft-roguelike/wiki/Config-File#mobenchantedlevels)
 - Optional list of integers in the range [-1:MAX_INT)
 - Default value of `-1,-1,-1,-1,-1`
 - Represents the level of which equipment should be enchanted when spawning a mob that has enchanted gear on that dungeon level. Each subsequent integer maps to a dungeon layer level (e.g. first layer, second layer, ... currently only 5 layers exist with indices 0-4).
