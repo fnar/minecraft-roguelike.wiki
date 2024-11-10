@@ -18,7 +18,7 @@ If a setting name is provided (e.g. "builtin:forest" or "builtinForest") then th
 ## `roguelike give <novelty item name>`
 Gives a novelty item to the command user
     
-* [`/roguelike room`](https://github.com/fnar/minecraft-roguelike/wiki/Room-Command)
+* [`/roguelike room [<room type>]`](https://github.com/fnar/minecraft-roguelike/wiki/Room-Command)
 
 ## `roguelike settings reload`
 reload the settings resolver, which includes both builtin and custom settings
