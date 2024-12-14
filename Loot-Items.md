@@ -16,9 +16,18 @@ Loot is the value of the ''data'' field in a [Weighted](Weighted-Entry) Loot obj
 ```json
 {"name": "minecraft:wheat"}
 ```
+
 ```json
 {"name": "minecraft:stone", "meta": 0, "min": 4, "max": 16}
 ```
+
+```json
+{"name": "minecraft:enchanted_book", "nbt": "{StoredEnchantments: [{lvl: 1, id: 34}]}"}
+{"name": "minecraft:enchanted_book", "nbt": "{StoredEnchantments: [{lvl: 1, id: 16}]}"}
+{"name": "minecraft:enchanted_book", "nbt": "{StoredEnchantments: [{lvl: 1, id: 0}]}"}
+{"name": "minecraft:enchanted_book", "nbt": "{StoredEnchantments: [{lvl: 1, id: 32}]}"}
+```
+(for enchantment ID's refer to an [enchantment id list](https://www.minecraftforum.net/forums/minecraft-java-edition/creative-mode/365638-enchantment-id-list) -- thanks again [@kameib](https://github.com/kameib) !)
 
 ```json
 {"name": "minecraft:Paper", "nbt": "{display:{Name:\"Trading Card\",Lore:[\"Air\",\"Element\",\"Common\",\"#10\"]}}"}
